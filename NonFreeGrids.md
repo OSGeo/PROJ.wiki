@@ -1,4 +1,3 @@
-# Non-Free Grids
 Not all grid shift files have licencing that allows them to be freely distributed, but can be obtained by users through free and legal methods.
 
 ## Canada NTv2.0
