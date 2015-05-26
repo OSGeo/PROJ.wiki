@@ -36,3 +36,14 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
    * ftp://ftp.remotesensing.org/proj/from_kai/PROJ.4.3.3.tar.gz: The last PROJ 4.3 release produced by Gerald Evenden (classic PROJ.4)
    * ftp://ftp.remotesensing.org/proj/from_kai/: A snapshot of everything on the kai.er.usgs.gov/pub/PROJ.4 directory as of March/2000
 
+## Documentation
+
+ * ftp://ftp.remotesensing.org/proj/OF90-284.pdf (2.7MB): The main users manual for PROJ; however, this dates from PROJ.3 - the addendums ftp://ftp.remotesensing.org/proj/proj.4.3.pdf, ftp://ftp.remotesensing.org/proj/proj.4.3.I2.pdf (2MB), and ftp://ftp.remotesensing.org/proj/swiss.pdf (78KB)] contain important additional information
+ * [proj](ManProj), [cs2cs](Mancs2cs), and [geod](Mangeod) man pages
+ * [ProjAPI Reference](ProjAPI) and [source](https://github.com/OSGeo/proj.4)
+ * [Frequently Asked Questions and Answers](FAQ)
+ * [General Parameter Notes](GenParms)
+ * [Projections List](ProjectionsList] in the Wiki for a few, particularly new, projections
+ * [Projections List](http://www.remotesensing.org/geotiff/proj_list/ Projections List) page on the GeoTIFF site includes information on how to describe many common projections with PROJ.4 command arguments
+ * [VerticalDatums](VerticalDatums) - working notes on the project to support vertical datums in PROJ.4
+ * [Gerald Evenden's libproj](http://home.comcast.net/~gevenden56/proj/): includes some updates and documentation for his slimmed down libproj
