@@ -85,6 +85,6 @@ The output is a CTable2 format grid shift file suitable for use with PROJ.4 (4.8
 cs2cs +proj=latlong +ellps=GRS80 +nadgrids=./nad83_2002.ct2 +to +proj=latlong +datum=WGS84
 ```
 
-# See Also
+## See Also
 
  * http://www.ngs.noaa.gov/TOOLS/Htdp/Htdp.shtml - NGS/NOAA page about the HTDP model and program.  Source for the HTDP program can be downloaded from here. 
