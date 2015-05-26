@@ -8,11 +8,6 @@ The purpose of the Quadrilateralized Spherical Cube (QSC) projection is to proje
 [[img/leftside.jpg|width=120px]]  | [[img/frontside.jpg|width=120px]]  |  [[img/rightside.jpg|width=120px]]  |[[img/backside.jpg|width=120px]]
   |  [[img/bottomside.jpg|width=120px]]         |             | 
 
-
-||                                || [[Image(topside.jpg, 120px)]]    ||                                 ||                                ||
-|| [[Image(leftside.jpg, 120px)]] || [[Image(frontside.jpg, 120px)]]  || [[Image(rightside.jpg, 120px)]] || [[Image(backside.jpg, 120px)]] ||
-||                                || [[Image(bottomside.jpg, 120px)]] ||                                 ||                                ||
-
 For this purpose, other alternatives can be used, notably Gnomonic projection or [HEALPix](ProjHealPix).
 
 However, QSC projection has the following favorable properties:
