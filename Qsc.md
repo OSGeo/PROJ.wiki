@@ -1,6 +1,14 @@
 The purpose of the Quadrilateralized Spherical Cube (QSC) projection is to project a sphere surface onto the six sides of a cube:
 
-[[Image(sphere-in-cube.jpg, 300px)]]
+![Image](img/sphere-in-cube.jpg)
+
+   -          |  -            | -             | -
+------------- | ------------- | ------------- | -------------
+  |  ![topside.jpg](img/topside.jpg)             |             | 
+Content Cell  | Content Cell  |  e            | 4
+Content Cell  | Content Cell  |  e            | 4
+
+
 
 ||                                || [[Image(topside.jpg, 120px)]]    ||                                 ||                                ||
 || [[Image(leftside.jpg, 120px)]] || [[Image(frontside.jpg, 120px)]]  || [[Image(rightside.jpg, 120px)]] || [[Image(backside.jpg, 120px)]] ||
