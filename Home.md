@@ -43,7 +43,7 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
  * [ProjAPI Reference](ProjAPI) and [source](https://github.com/OSGeo/proj.4)
  * [Frequently Asked Questions and Answers](FAQ)
  * [General Parameter Notes](GenParms)
- * [Projections List](ProjectionsList] in the Wiki for a few, particularly new, projections
+ * [Projections List](ProjectionsList) in the Wiki for a few, particularly new, projections
  * [Projections List](http://www.remotesensing.org/geotiff/proj_list/ Projections List) page on the GeoTIFF site includes information on how to describe many common projections with PROJ.4 command arguments
  * [VerticalDatums](VerticalDatums) - working notes on the project to support vertical datums in PROJ.4
  * [Gerald Evenden's libproj](http://home.comcast.net/~gevenden56/proj/): includes some updates and documentation for his slimmed down libproj
