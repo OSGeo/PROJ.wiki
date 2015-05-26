@@ -1,6 +1,6 @@
 ## CalCOFI
 
-[[Image(calcofi.png)]]
+![CalCOFI](calcofi.png)
 
 The CalCOFI pseudo-projection is the line and station coordinate system 
 of the California Cooperative Oceanic Fisheries Investigations program, 
