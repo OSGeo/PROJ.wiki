@@ -1,13 +1,11 @@
-= GEOS =
-
 The geos projection pictures how a geostationary satellite scans the earth at regular scanning angle intervals.
 
-[[Image(image.png)]]
+[[Image(geos.png)]]
 
 In order to project using the geos projection you can do the following:
-{{{
+```bash
 proj +proj=geos +h=35785831.0
-}}}
+```
 
 The required argument `h` is the viewing point (satellite position) height above the earth.
 
@@ -18,11 +16,11 @@ Other arguments include:
 
 The projection coordinate relate to the scanning angle by the following simple relation:
 
-{{{
+```bash
 scanning_angle (radians) = projection_coordinate / h
-}}}
+```
 
-== Note on `sweep` ==
+## Note on `sweep`
 
 The viewing instrument on-board geostationary satellites described by this projection have a two-axis gimbal viewing geometry. This means that the different scanning positions are obtained by rotating the gimbal along a N/S axis (or ''y'') and a E/W axis (or ''x'').
 
