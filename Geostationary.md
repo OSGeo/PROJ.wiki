@@ -1,6 +1,6 @@
 The geos projection pictures how a geostationary satellite scans the earth at regular scanning angle intervals.
 
-[[Image(geos.png)]]
+![Image](geos.png)
 
 In order to project using the geos projection you can do the following:
 ```bash
@@ -12,7 +12,7 @@ The required argument `h` is the viewing point (satellite position) height above
 Other arguments include:
 
  * `lon_0`: the subsatellite longitude point
- * `sweep`: the sweep angle axis of the viewing instrument. Can be `x` or `y` (`x` is the default). ('''new in 4.8.0''')
+ * `sweep`: the sweep angle axis of the viewing instrument. Can be `x` or `y` (`x` is the default). (*new in 4.8.0*)
 
 The projection coordinate relate to the scanning angle by the following simple relation:
 
