@@ -1,16 +1,12 @@
-= PROJ.4 - General Parameters =
+This document attempts to describe a variety of the PROJ.4 parameters which can be applied to all, or many coordinate system definitions.  This document does not attempt to describe the parameters particular to particular projection types.  Some of these can be found in the GeoTIFF [Projections Transform List](http://www.remotesensing.org/geotiff/proj_list/).  The definitive documentation for most parameters is Gerald's original documentation available from the main PROJ.4 page.
 
-This document attempts to describe a variety of the PROJ.4 parameters which can be applied to all, or many coordinate system definitions.  This document does not attempt to describe the parameters particular to particular projection types.  Some of these can be found in the GeoTIFF [http://www.remotesensing.org/geotiff/proj_list/ Projections Transform List].  The definitative documentation for most parameters is Gerald's original documentation available from the main PROJ.4 page.
-
-[[TOC(inline)]]
-
-== Parameter list ==
+## Parameter list
 
 Common parameters:
 
-(this PROJ.4 distribution including cs2cs and datum support)
+(this PROJ.4 distribution including `cs2cs` and datum support)
 
-{{{
+```
 +a         Semimajor radius of the ellipsoid axis
 +alpha     ? Used with Oblique Mercator and possibly a few others
 +axis      Axis orientation (new in 4.8.0)
@@ -40,14 +36,14 @@ Common parameters:
 +x_0       False easting
 +y_0       False northing
 +zone      UTM zone
-}}}
+```
 
 
 Extended list provided by Gerald Evenden "grepped out of the RCS directory".
 
 (libproj4 by G.E.; no datum support)
 
-{{{
+```
 +a         Semimajor radius of the ellipsoid axis
 +alpha     ? Used with Oblique Mercator and possibly a few others
 +azi
@@ -122,7 +118,7 @@ Extended list provided by Gerald Evenden "grepped out of the RCS directory".
 +x_0       False easting
 +y_0       False northing
 +zone      UTM zone
-}}}
+``
 
 See GE's [libproj4 manual](http://members.verizon.net/~gerald.evenden/proj4/manual.pdf) for further details ([copy in wayback machine](http://web.archive.org/web/20080807155507/http://members.verizon.net/~gerald.evenden/proj4/manual.pdf)).
 
