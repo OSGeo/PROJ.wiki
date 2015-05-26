@@ -1,4 +1,4 @@
-![Image](healpix.png)
+![Image](img/healpix.png)
 
 The HEALPix projection is area preserving and can be used with a spherical and ellipsoidal model.  It was initially developed for mapping cosmic background microwave radiation.  The image below is the graphical representation of the mapping and consists of eight isomorphic triangular interrupted map graticules.  The north and south contains four in which straight meridians converge polewards to a point and unequally spaced horizontal parallels.  HEALPix provides a mapping in which points of equal latitude and equally spaced longitude are mapped to points of equal latitude and equally spaced longitude with the module of the polar interruptions.
 

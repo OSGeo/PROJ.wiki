@@ -1,6 +1,6 @@
 The geos projection pictures how a geostationary satellite scans the earth at regular scanning angle intervals.
 
-![Image](geos.png)
+![Image](img/geos.png)
 
 In order to project using the geos projection you can do the following:
 ```bash
