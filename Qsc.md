@@ -5,9 +5,8 @@ The purpose of the Quadrilateralized Spherical Cube (QSC) projection is to proje
    -          |  -            | -             | -
 ------------- | ------------- | ------------- | -------------
   |  ![topside.jpg](img/topside.jpg)             |             | 
-Content Cell  | Content Cell  |  e            | 4
-Content Cell  | Content Cell  |  e            | 4
-
+![leftside.jpg](img/leftside.jpg)  | ![frontside.jpg](img/frontside.jpg)  |  ![rightside.jpg](img/rightside.jpg)            | ![backside.jpg](img/backside.jpg)
+  |  ![bottomside.jpg](img/bottomside.jpg)             |             | 
 
 
 ||                                || [[Image(topside.jpg, 120px)]]    ||                                 ||                                ||
