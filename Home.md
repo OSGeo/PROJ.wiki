@@ -23,7 +23,7 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
    * [Portuguese grids](http://www.fc.up.pt/pessoas/jagoncal/coordenadas/index.htm) for ED50, Lisbon 1890, Lisbon 1937 and Datum 73
    * [Brazilian grids](http://www.ibge.gov.br/home/geociencias/geodesia/param_transf/default_param_transf.shtm) for datums Corrego Alegre 1961, Corrego Alegre 1970-72, SAD69 and SAD69(96)
    * [South African grid](http://eepublishers.co.za/article/datum-transformations-using-the-ntv2-grid.html) (Cape to Hartebeesthoek94 or WGS84)
-   * [Dutch grid](https://www.kadaster.nl/web/Themas/Registraties/Rijksdriehoeksmeting/Transformatie-van-coordinaten.htm Dutch grid) (Registration required before download)
+   * [Dutch grid](https://www.kadaster.nl/web/Themas/Registraties/Rijksdriehoeksmeting/Transformatie-van-coordinaten.htm) (Registration required before download)
 
  * Binaries:
    * [PostgreSQL RPM Repository](http://yum.postgresql.org): Up2date Proj (and other GIS) RPMs
@@ -44,7 +44,7 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
  * [Frequently Asked Questions and Answers](FAQ)
  * [General Parameter Notes](GenParms)
  * [Projections List](ProjectionsList) in the Wiki for a few, particularly new, projections
- * [Projections List](http://www.remotesensing.org/geotiff/proj_list/ Projections List) page on the GeoTIFF site includes information on how to describe many common projections with PROJ.4 command arguments
+ * [Projections List](http://www.remotesensing.org/geotiff/proj_list/) page on the GeoTIFF site includes information on how to describe many common projections with PROJ.4 command arguments
  * [VerticalDatums](VerticalDatums) - working notes on the project to support vertical datums in PROJ.4
  * [Gerald Evenden's libproj](http://home.comcast.net/~gevenden56/proj/): includes some updates and documentation for his slimmed down libproj
 
@@ -119,7 +119,7 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [[GeodesicCalculations]]
  * [Snyder, 1987: Map projections; a working manual](http://pubs.er.usgs.gov/usgspubs/pp/pp1395)
  * [Grids & Datums](http://www.asprs.org/resources/GRIDS/): Clifford J. Mugnier's columns in PE&RS
- * [MapRef](http://www.mapref.org MapRef): Assorted general information on projections, and related topics
+ * [MapRef](http://www.mapref.org): Assorted general information on projections, and related topics
  * [NGA Publications on Geodesy](http://earth-info.nga.mil/GandG/publications/index.html)
  * [Map projections](http://www.progonos.com/furuti/MapProj/CartIndex/cartIndex.html): An introduction to cartography emphasizing map projections: their properties, applications and basic mathematics
  * [Paul B. Anderson's Map Projections Site](http://www.galleryofmapprojections.com/)
@@ -131,12 +131,12 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [fProj4](http://wiki.ferhatbingol.com/index.php/MySQL/Scientific:Packages:fPROJ4) - bindings for proj.4 in MySQL
  * [proj4rb](http://proj4rb.rubyforge.org) - bindings for proj4 in ruby ('proj4rb' gem)
  * [pyproj](http://pypi.python.org/pypi/pyproj/1.9.0) - Python interface (wrapper) for proj4
- * [proj4tcl](http://wiki.tcl.tk/41270 proj4tcl) - bindings for proj4 in tcl (critcl source)
+ * [proj4tcl](http://wiki.tcl.tk/41270) - bindings for proj4 in tcl (critcl source)
 
 ### Other projections libraries/software
 
  * [PROJ4JS](http://www.proj4js.org) - Javascript projections implementation
- * [PROJ4PHP](http://sourceforge.net/projects/proj4php/ PROJ4PHP) - PHP projections implementation
+ * [PROJ4PHP](http://sourceforge.net/projects/proj4php/) - PHP projections implementation
  * [GMT](http://gmt.soest.hawaii.edu) - Generic Mapping Tools, includes reprojection services
  * [GCTPC](http://edc.usgs.gov/pub/software/gctpc): The other widely used projection package from the USGS
  * [Geotrans](http://earth-info.nga.mil/GandG/geotrans): a projections and datum shift program from NIMA/NGA
