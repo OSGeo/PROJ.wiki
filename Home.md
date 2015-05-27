@@ -142,5 +142,5 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [Geotrans](http://earth-info.nga.mil/GandG/geotrans): a projections and datum shift program from NIMA/NGA
  * [GeographicLib](http://geographiclib.sourceforge.net): C++ class for projection, geodesic and geoid calculations by Charles Karney
  * [JHLabs Java Map Projection Library](http://www.jhlabs.com/java/maps/proj/): Loosely derived from PROJ.4 with similar syntax
- * [GeoTools](http://geotools.org/: GeoTools is a Java GIS library that includes sophisticated projections support
+ * [GeoTools](http://geotools.org/): GeoTools is a Java GIS library that includes sophisticated projections support
  * [PCTrans](http://www.defensie.nl/english/navy/hydrographic_service/nautical_applications/pctrans): A Projection/Datum converter for Windows from the Dutch Navy, with most worldwide datums
