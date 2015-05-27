@@ -59,4 +59,16 @@ The PROJ.4 mailing list is also available by NNTP at news://news.gmane.org/gmane
  * [List Open Bugs](https://github.com/OSGeo/proj.4/issues)
  * [List Open Enhancement Requests](https://github.com/OSGeo/proj.4/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
 
+## Plans
 
+PROJ.4 is in active use by [GRASS GIS](http://grass.osgeo.org), [MapServer](http://mapserver.org), [PostGIS](http://www.postgis.org), [Thuban](http://thuban.intevation.org), [OGDI](http://ogdi.sourceforge.net), [Mapnik](http://mapnik.org), [TopoCad](http://c.panel.free.fr/topocad/), [GDAL/OGR](http://www.gdal.org) as well as various other projects.
+
+Since work started on the PROJ.4.4.x series of releases, various bug fixes have been incorporated, and the build system has been overhauled to use autoconf/libtool.  Support has also been added for 3 and 7 parameter datum shifts, the `PJ*` structure now also carries datum information and `PJ*` can be considered a full coordinate system (geographic coordinate systems are also now supported with the `+proj=latlong` pseudo-projection).  The new `cs2cs` program performs a similar function to the `proj` program, but transforming from any one coordinate system to another.  The new `pj_transform()` is used to access the extended coordinate system to coordinate system transformation with datum shifting.  Work is underway to improve ThreadSafety.
+
+A mapping file (`epsg`) has also been introduced mapping most [EPSG](http://www.epsg.org) coordinate systems to PROJ.4 format.
+
+As of May 2008 PROJ.4 has become part of the [MetaCRS](http://wiki.osgeo.org/wiki/MetaCRS) project, a confederation of coordinate systems related projects and it is hoped MetaCRS will enter incubation as an [OSGeo](http://www.osgeo.org) project.
+
+Future plans for PROJ.4 will hopefully include better online documentation, refinement of datum shifting support and extension of the external programming API for greater convenience in handling coordinate systems from applications.
+
+If you are a user of PROJ.4, and/or are interested in contributing please drop me a line and join the mailing list.
