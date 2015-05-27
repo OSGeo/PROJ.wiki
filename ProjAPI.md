@@ -1,21 +1,20 @@
 Procedure `pj_init()` selects and initializes a cartographic projection with its argument control parameters.  `argc` is the number of elements in the array of control strings argv that each contain individual cartographic control keyword assignments (+ proj arguments).  The list must contain at least the proj=projection and Earth's radius or elliptical parameters.  If the initialization of the projection is successful a valid address is returned otherwise a NULL value.
 
-The pj_init_plus() function operates similarly to pj_init() but takes a single string containing the definition, with each parameter prefixed with a plus sign.  For example "+proj=utm +zone=11 +ellps=WGS84".
+The `pj_init_plus()` function operates similarly to `pj_init()` but takes a single string containing the definition, with each parameter prefixed with a plus sign.  For example `+proj=utm +zone=11 +ellps=WGS84`.
 
-Once initialization is performed either forward or inverse projections can be performed with the returned value of pj_init() used as the argument proj. The argument structure projUV values u and v contain respective longitude and latitude or x and y. Latitude and longitude are in radians.  If a projection operation fails, both elements of projUV are set to HUGE_VAL (defined in math.h).
+Once initialization is performed either forward or inverse projections can be performed with the returned value of `pj_init()` used as the argument proj. The argument structure projUV values u and v contain respective longitude and latitude or x and y. Latitude and longitude are in radians.  If a projection operation fails, both elements of projUV are set to `HUGE_VAL` (defined in `math.h`).
 
-Note: all projections have a forward mode, but some do not have an inverse projection. If the projection does not have an inverse the projPJ structure element inv will be NULL.
+Note: all projections have a forward mode, but some do not have an inverse projection. If the projection does not have an inverse the projPJ structure element inv will be `NULL`.
 
-The pj_transform function may be used to transform points between the two provided coordinate systems. In addition to converting between cartographic projection coordinates and geographic coordinates, this function also takes care of datum shifts if possible between the source and destination coordinate system.  Unlike pj_fwd() and pj_inv() it is also allowable for the coordinate system definitions (projPJ *) to be geographic coordinate systems (defined as +proj=latlong). The x, y and z arrays contain the input values of the points, and are replaced with the output values. The function returns zero on success, or the error number (also in pj_errno) on failure.
+The `pj_transform` function may be used to transform points between the two provided coordinate systems. In addition to converting between cartographic projection coordinates and geographic coordinates, this function also takes care of datum shifts if possible between the source and destination coordinate system.  Unlike `pj_fwd()` and `pj_inv()` it is also allowable for the coordinate system definitions `(projPJ *)` to be geographic coordinate systems (defined as `+proj=latlong). The x, y and z arrays contain the input values of the points, and are replaced with the output values. The function returns zero on success, or the error number (also in `pj_errno`) on failure.
 
-Memory associated with the projection may be freed with pj_free().
+Memory associated with the projection may be freed with `pj_free()`.
 
-== EXAMPLE ==
+## EXAMPLE
 
 The  following program reads latitude and longitude values in decimal degress, performs  Mercator projection with a Clarke 1866 ellipsoid and a 33° latitude of true scale and prints the projected cartesian values in meters:
 
-{{{
-#!c
+```c
        #include <proj_api.h>
 
        main(int argc, char **argv) {
@@ -34,15 +33,15 @@ The  following program reads latitude and longitude values in decimal degress, p
             }
             exit(0);
        }
-}}}
+```
 
-For this program, an input of "-16 20.25" would give a result of "-1495284.21 1920596.79".
+For this program, an input of `-16 20.25` would give a result of `-1495284.21 1920596.79`.
 
-== API Functions ==
+## API Functions
 
-=== Basic API === 
+### Basic API
 
-'''int [wiki:pj_transform]( projPJ srcdefn, projPJ dstdefn, long point_count, int point_offset, double *x, double *y, double *z );'''
+`int [[pj_transform]]( projPJ srcdefn, projPJ dstdefn, long point_count, int point_offset, double *x, double *y, double *z );`
 
 Transform the x/y/z points from the source coordinate system to the destination coordinate system. 
 
