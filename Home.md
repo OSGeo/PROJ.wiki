@@ -124,3 +124,23 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [Map projections](http://www.progonos.com/furuti/MapProj/CartIndex/cartIndex.html): An introduction to cartography emphasizing map projections: their properties, applications and basic mathematics
  * [Paul B. Anderson's Map Projections Site](http://www.galleryofmapprojections.com/)
  * [Troy Brant's site](http://troybrant.net/blog/2010/01/mkmapview-and-zoom-levels-a-visual-guide/) about Google Mercator, and tiling scheme
+
+###Language bindings
+
+ * [PROJ.4 VB Wrappers](http://ftp.dfg.ca.gov/Public/BDB/Tools/proj4/proj_api.zip) from Eric G. Miller.
+ * [fProj4](http://wiki.ferhatbingol.com/index.php/MySQL/Scientific:Packages:fPROJ4) - bindings for proj.4 in MySQL
+ * [proj4rb](http://proj4rb.rubyforge.org) - bindings for proj4 in ruby ('proj4rb' gem)
+ * [pyproj](http://pypi.python.org/pypi/pyproj/1.9.0) - Python interface (wrapper) for proj4
+ * [proj4tcl](http://wiki.tcl.tk/41270 proj4tcl) - bindings for proj4 in tcl (critcl source)
+
+### Other projections libraries/software
+
+ * [PROJ4JS](http://www.proj4js.org) - Javascript projections implementation
+ * [PROJ4PHP](http://sourceforge.net/projects/proj4php/ PROJ4PHP) - PHP projections implementation
+ * [GMT](http://gmt.soest.hawaii.edu) - Generic Mapping Tools, includes reprojection services
+ * [GCTPC](http://edc.usgs.gov/pub/software/gctpc): The other widely used projection package from the USGS
+ * [Geotrans](http://earth-info.nga.mil/GandG/geotrans): a projections and datum shift program from NIMA/NGA
+ * [GeographicLib](http://geographiclib.sourceforge.net): C++ class for projection, geodesic and geoid calculations by Charles Karney
+ * [JHLabs Java Map Projection Library](http://www.jhlabs.com/java/maps/proj/): Loosely derived from PROJ.4 with similar syntax
+ * [GeoTools](http://geotools.org/: GeoTools is a Java GIS library that includes sophisticated projections support
+ * [PCTrans](http://www.defensie.nl/english/navy/hydrographic_service/nautical_applications/pctrans): A Projection/Datum converter for Windows from the Dutch Navy, with most worldwide datums
