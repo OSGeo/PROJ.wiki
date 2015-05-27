@@ -15,24 +15,24 @@ Memory associated with the projection may be freed with `pj_free()`.
 The  following program reads latitude and longitude values in decimal degress, performs  Mercator projection with a Clarke 1866 ellipsoid and a 33° latitude of true scale and prints the projected cartesian values in meters:
 
 ```c
-       #include <proj_api.h>
+#include <proj_api.h>
 
-       main(int argc, char **argv) {
-            projPJ pj_merc, pj_latlong;
-            double x, y;
+main(int argc, char **argv) {
+     projPJ pj_merc, pj_latlong;
+     double x, y;
 
-            if (!(pj_merc = pj_init_plus("+proj=merc +ellps=clrk66 +lat_ts=33")) )
-               exit(1);
-            if (!(pj_latlong = pj_init_plus("+proj=latlong +ellps=clrk66")) )
-               exit(1);
-            while (scanf("%lf %lf", &x, &y) == 2) {
-               x *= DEG_TO_RAD;
-               y *= DEG_TO_RAD;
-               p = pj_transform(pj_latlong, pj_merc, 1, 1, &x, &y, NULL );
-               printf("%.2f\t%.2f\n", x, y);
-            }
-            exit(0);
-       }
+     if (!(pj_merc = pj_init_plus("+proj=merc +ellps=clrk66 +lat_ts=33")) )
+        exit(1);
+     if (!(pj_latlong = pj_init_plus("+proj=latlong +ellps=clrk66")) )
+        exit(1);
+     while (scanf("%lf %lf", &x, &y) == 2) {
+        x *= DEG_TO_RAD;
+        y *= DEG_TO_RAD;
+        p = pj_transform(pj_latlong, pj_merc, 1, 1, &x, &y, NULL );
+        printf("%.2f\t%.2f\n", x, y);
+     }
+     exit(0);
+}
 ```
 
 For this program, an input of `-16 20.25` would give a result of `-1495284.21 1920596.79`.
@@ -45,62 +45,62 @@ For this program, an input of `-16 20.25` would give a result of `-1495284.21 19
 
 Transform the x/y/z points from the source coordinate system to the destination coordinate system. 
 
-'''projPJ [wiki:pj_init_plus](const char *definition);'''
+`projPJ [wiki:pj_init_plus](const char *definition);`
 
 Create a projPJ coordinate system object from the string definition. 
 
-'''void pj_free( projPJ pj );'''
+`void pj_free( projPJ pj );`
 
 Frees all resources associated with pj.
 
-=== Advanced Functions ===
+### Advanced Functions 
 
-'''int pj_is_latlong( projPJ pj );'''
+`int pj_is_latlong( projPJ pj );`
 
-Returns TRUE if the passed coordinate system is geographic (proj=latlong).  
+Returns TRUE if the passed coordinate system is geographic (`proj=latlong`).
 
-'''int pj_is_geocent( projPJ pj );'''
+`int pj_is_geocent( projPJ pj );`
 
-Returns TRUE if the coordinate system is geocentric (proj=geocent).
+Returns TRUE if the coordinate system is geocentric (`proj=geocent`).
 
-'''char *pj_get_def( projPJ pj, int options);'''
+`char *pj_get_def( projPJ pj, int options);`
 
-Returns the PROJ.4 initialization string suitable for use with pj_init_plus() that would produce this coordinate system, but with the definition expanded as much as possible (for instance +init= and +datum= definitions). 
+Returns the PROJ.4 initialization string suitable for use with `pj_init_plus()` that would produce this coordinate system, but with the definition expanded as much as possible (for instance `+init=` and `+datum=` definitions). 
 
-'''projPJ pj_latlong_from_proj( projPJ pj_in );'''
+`projPJ pj_latlong_from_proj( projPJ pj_in );`
 
-Returns a new coordinate system definition which is the geographic coordinate (lat/long) system underlying pj_in.  
+Returns a new coordinate system definition which is the geographic coordinate (lat/long) system underlying `pj_in`.
 
-=== Environment Functions ===
+### Environment Functions 
 
-'''void pj_set_finder( const char *(*new_finder)(const char *) );'''
+`void pj_set_finder( const char *(*new_finder)(const char *) );`
 
 Install a custom function for finding init and grid shift files.
 
-'''void pj_set_searchpath ( int count, const char **path );'''
+`void pj_set_searchpath ( int count, const char **path );`
 
 Set a list of directories to search for init and grid shift files.
 
-'''void pj_deallocate_grids( void );'''
+`void pj_deallocate_grids( void );`
 
 Frees all resources associated with loaded and cached datum shift grids. 
 
-'''char *pj_strerrno( int );'''
+`char *pj_strerrno( int );`
 
 Returns the error text associated with the passed in error code.
 
-'''int *pj_get_errno_ref( void );'''
+`int *pj_get_errno_ref( void );`
 
 Returns a pointer to the global pj_errno error variable.
 
-'''const char *pj_get_release( void );'''
+`const char *pj_get_release( void );`
 
 Returns an internal string describing the release version.
 
-=== Obsolete Functions ===
+### Obsolete Functions 
 
-'''XY pj_fwd( LP lp, PJ *P );'''
+`XY pj_fwd( LP lp, PJ *P );`
 
-'''LP pj_inv( XY xy, PJ *P );'''
+`LP pj_inv( XY xy, PJ *P );`
 
-'''projPJ pj_init(int argc, char **argv);'''
+`projPJ pj_init(int argc, char **argv);`
