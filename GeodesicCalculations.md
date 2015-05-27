@@ -114,7 +114,7 @@ Implementations in [Python](http://pypi.python.org/pypi/geographiclib),
 [Java](http://geographiclib.sourceforge.net/html/java/) are also available.
 
 The algorithms are described in
- * C. F. F. Karney, *[http://dx.doi.org/10.1007/s00190-012-0578-z Algorithms for geodesics]*, J. Geodesy **87**(1), 43-55 (2013),
+ * C. F. F. Karney, *[Algorithms for geodesics](http://dx.doi.org/10.1007/s00190-012-0578-z)*, J. Geodesy **87**(1), 43-55 (2013),
 DOI: [10.1007/s00190-012-0578-z](http://dx.doi.org/10.1007/s00190-012-0578-z); addenda http://geographiclib.sf.net/geod-addenda.html
 
 ## Triaxial Ellipsoid
@@ -124,7 +124,7 @@ than an ellipsoid of revolution.
 The problem of geodesics on a triaxial ellipsoid was solved by Jacobi in 1838.
 For a discussion of this problem see
  * http://geographiclib.sourceforge.net/html/triaxial.html
- * the wikipedia entry: [Geodesics on a triaxial ellipsoid](https://en.wikipedia.org/wiki/Geodesics_on_an_ellipsoid#Geodesics_on_a_triaxial_ellipsoid
+ * the wikipedia entry: [Geodesics on a triaxial ellipsoid](https://en.wikipedia.org/wiki/Geodesics_on_an_ellipsoid#Geodesics_on_a_triaxial_ellipsoid)
 
 ## The History
 
