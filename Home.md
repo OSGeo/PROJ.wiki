@@ -47,3 +47,16 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
  * [Projections List](http://www.remotesensing.org/geotiff/proj_list/ Projections List) page on the GeoTIFF site includes information on how to describe many common projections with PROJ.4 command arguments
  * [VerticalDatums](VerticalDatums) - working notes on the project to support vertical datums in PROJ.4
  * [Gerald Evenden's libproj](http://home.comcast.net/~gevenden56/proj/): includes some updates and documentation for his slimmed down libproj
+
+## Mailing List
+
+A mailing list is available for users and developers of PROJ.4 as well as for discussion of general cartographic projections related issues.  Subscription, unsubscription and a web archive can be found at http://lists.maptools.org/mailman/listinfo/proj.
+The PROJ.4 mailing list is also available by NNTP at news://news.gmane.org/gmane.comp.gis.proj-4.devel and via HTML at http://news.gmane.org/gmane.comp.gis.proj-4.devel.
+
+## Bug Tracking
+
+ * [Submit a new bug report](https://github.com/OSGeo/proj.4/issues/new)
+ * [List Open Bugs](https://github.com/OSGeo/proj.4/issues)
+ * [List Open Enhancement Requests](https://github.com/OSGeo/proj.4/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
+
+
