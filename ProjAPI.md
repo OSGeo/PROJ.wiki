@@ -41,13 +41,13 @@ For this program, an input of `-16 20.25` would give a result of `-1495284.21 19
 
 ### Basic API
 
-`int [[pj_transform]]( projPJ srcdefn, projPJ dstdefn, long point_count, int point_offset, double *x, double *y, double *z );`
+`int pj_transform( projPJ srcdefn, projPJ dstdefn, long point_count, int point_offset, double *x, double *y, double *z );`
 
-Transform the x/y/z points from the source coordinate system to the destination coordinate system. 
+Transform the x/y/z points from the source coordinate system to the destination coordinate system ([more info](pj_transform)).
 
-`projPJ [wiki:pj_init_plus](const char *definition);`
+`projPJ pj_init_plus(const char *definition);`
 
-Create a projPJ coordinate system object from the string definition. 
+Create a projPJ coordinate system object from the string definition ([more info](pj_init_plus)).
 
 `void pj_free( projPJ pj );`
 
