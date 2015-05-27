@@ -79,7 +79,8 @@ Later he posted that this was not in fact the translation of NGS FORTRAN code, b
 The PROJ.4 [geod](Mangeod) program can be used for great circle distances on an ellipsoid.  As of proj verion 4.9.0, this uses a translation of `GeographicLib::Geodesic` (see below) into C.  The underlying geodesic calculation API is exposed as part of the PROJ.4 library (via the `geodesic.h` header).  Prior to version 4.9.0, the algorithm documented here was used:
 
 Paul D. Thomas, 1970
-"Spheroidal Geodesics, Reference Systems, and Local Geometry"[[BR]] U.S. Naval Oceanographic Office, p. 162
+"Spheroidal Geodesics, Reference Systems, and Local Geometry"
+U.S. Naval Oceanographic Office, p. 162
 Engineering Library 526.3 T36s
 
 http://handle.dtic.mil/100.2/AD0703541
@@ -113,7 +114,8 @@ Implementations in [Python](http://pypi.python.org/pypi/geographiclib),
 [Java](http://geographiclib.sourceforge.net/html/java/) are also available.
 
 The algorithms are described in
- * C. F. F. Karney, *[http://dx.doi.org/10.1007/s00190-012-0578-z Algorithms for geodesics]*, J. Geodesy **87**(1), 43-55 (2013),[[BR]] DOI: [10.1007/s00190-012-0578-z](http://dx.doi.org/10.1007/s00190-012-0578-z); addenda http://geographiclib.sf.net/geod-addenda.html
+ * C. F. F. Karney, *[http://dx.doi.org/10.1007/s00190-012-0578-z Algorithms for geodesics]*, J. Geodesy **87**(1), 43-55 (2013),
+DOI: [10.1007/s00190-012-0578-z](http://dx.doi.org/10.1007/s00190-012-0578-z); addenda http://geographiclib.sf.net/geod-addenda.html
 
 ## Triaxial Ellipsoid
 
