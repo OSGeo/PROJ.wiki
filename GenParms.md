@@ -126,7 +126,7 @@ Further details for projection at http://www.remotesensing.org/geotiff/proj_list
 
 ## Units
 
-Horizontal units can be specified using the +units= keyword with a symbolic name for a unit (ie. us-ft).  Alternatively the translation to meters can be specified with the +to_meter keyword (ie. 0.304800609601219 for US feet).  The -lu argument to cs2cs or proj can be used to list symbolic unit names.  The default unit is meters. 
+Horizontal units can be specified using the +units= keyword with a symbolic name for a unit (ie. us-ft).  Alternatively the translation to meters can be specified with the +to_meter keyword (ie. 0.304800609601219 for US feet).  The -lu argument to cs2cs or proj can be used to list symbolic unit names.  The default unit is degrees. 
 
 ## Vertical Units
 
