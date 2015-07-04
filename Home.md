@@ -1,5 +1,8 @@
 # PROJ.4 - Cartographic Projections Library
 
+Travis: [![Build Status](https://travis-ci.org/OSGeo/proj.4.svg?branch=master)](https://travis-ci.org/OSGeo/proj.4)
+AppVeyor: [![Build status](https://ci.appveyor.com/api/projects/status/584j49uguwoo5evi?svg=true)](https://ci.appveyor.com/project/OSGeo/proj-4)
+
 ## Download
 
 The current development source is available from https://github.com/OSGeo/proj.4.git
