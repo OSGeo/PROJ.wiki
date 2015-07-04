@@ -2,6 +2,7 @@
 
 Travis: [![Build Status](https://travis-ci.org/OSGeo/proj.4.svg?branch=master)](https://travis-ci.org/OSGeo/proj.4)
 AppVeyor: [![Build status](https://ci.appveyor.com/api/projects/status/584j49uguwoo5evi?svg=true)](https://ci.appveyor.com/project/OSGeo/proj-4)
+Coverage: [![Coverage Status](https://coveralls.io/repos/OSGeo/proj.4/badge.svg?branch=master)](https://coveralls.io/r/OSGeo/proj.4?branch=master)
 
 ## Download
 
