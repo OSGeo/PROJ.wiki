@@ -108,7 +108,9 @@ This is an attempt to do geodesic calculations "right", i.e.,
  * the area between a geodesic and the equator is computed (allowing the
    area of geodesic polygons to be found);
  * included also is an implementation in terms of elliptic integrals which
-   can deal with ellipsoids with 0.01 < b/a < 100.
+   can deal with ellipsoids with 0.01 < b/a < 100;
+ * can be compiled and linked with [MPFR](http://www.mpfr.org) to provide
+   results with arbitrary accuracy.
 
 A Javascript implementation is included, see
  * [geod-calc](http://geographiclib.sourceforge.net/scripts/geod-calc.html),
