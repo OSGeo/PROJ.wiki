@@ -81,7 +81,7 @@ Later he posted that this was not in fact the translation of NGS FORTRAN code, b
 
 ### PROJ.4 - geod program
 
-The PROJ.4 [geod](../Mangeod) program can be used for great circle distances on an ellipsoid.  As of proj verion 4.9.0, this uses a translation of `GeographicLib::Geodesic` (see below) into C.  The underlying geodesic calculation API is exposed as part of the PROJ.4 library (via the `geodesic.h` header).  Prior to version 4.9.0, the algorithm documented here was used:
+The PROJ.4 [geod](Mangeod) program can be used for great circle distances on an ellipsoid.  As of proj verion 4.9.0, this uses a translation of `GeographicLib::Geodesic` (see below) into C.  The underlying geodesic calculation API is exposed as part of the PROJ.4 library (via the `geodesic.h` header).  Prior to version 4.9.0, the algorithm documented here was used:
 
 Paul D. Thomas, 1970
 "Spheroidal Geodesics, Reference Systems, and Local Geometry"
