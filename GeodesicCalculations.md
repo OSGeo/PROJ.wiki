@@ -28,15 +28,18 @@ The simplest way to compute geodesics is using a sphere as an approximation for 
 
 > If 1 percent accuracy is enough, I think you can use spherical formulas with a fixed Earth radius.
 > You can find good formulas in the Aviation Formulary of Ed Williams, [http://williams.best.vwh.net/avform.htm]. 
+
 > For the fixed Earth radius, I would choose the average of the:
 >   c   = radius of curvature at the poles,
 >   b^2^ / a = radius of curvature in a meridian plane at the equator,
 > since these are the extreme values for the local radius of curvature of the earth ellipsoid.
+
 > If your coordinates are given in WGS84, then
 >   c   = 6 399 593.626 m,
 >   b^2^ / a = 6 335 439.327 m,
 > (see [http://home.online.no/~sigurdhu/WGS84_Eng.html]) so their average is 6,367,516.477 m.
 > The maximal error for distance calculation should then be less than 0.51 percent.
+
 > When computing the azimuth between two points by the spherical formulas,  I think the
 > maximal error on WGS84 will be 0.2 degrees, at least if the points are not too far away
 > (less than 1000 km apart, say). The error should be maximal near the equator, for azimuths near northeast etc. 
@@ -62,12 +65,14 @@ and algorithm details published in:
 Chris Veness has coded Vincenty's formulas as !JavaScript.  
 
 distance: http://www.movable-type.co.uk/scripts/latlong-vincenty.html
+
 direct:   http://www.movable-type.co.uk/scripts/latlong-vincenty-direct.html
 
 #### C code
 
 From Gerald Evenden: a library of the converted NGS Vincenty geodesic procedure and an application program, 'geodesic'.  In the case of a spherical earth Snyder's preferred equations are used.
  * http://article.gmane.org/gmane.comp.gis.proj-4.devel/3588/
+
 The link in this message is broken.  The correct URL is http://home.comcast.net/~gevenden56/proj/
 
 Earlier Mr. Evenden had posted to the PROJ.4 mailing list this code for determination of true distance and respective forward and back azimuths between two points on the ellipsoid.  Good for any pair of points that are not antipodal.
@@ -76,7 +81,7 @@ Later he posted that this was not in fact the translation of NGS FORTRAN code, b
 
 ### PROJ.4 - geod program
 
-The PROJ.4 [geod](Mangeod) program can be used for great circle distances on an ellipsoid.  As of proj verion 4.9.0, this uses a translation of `GeographicLib::Geodesic` (see below) into C.  The underlying geodesic calculation API is exposed as part of the PROJ.4 library (via the `geodesic.h` header).  Prior to version 4.9.0, the algorithm documented here was used:
+The PROJ.4 [geod](../Mangeod) program can be used for great circle distances on an ellipsoid.  As of proj verion 4.9.0, this uses a translation of `GeographicLib::Geodesic` (see below) into C.  The underlying geodesic calculation API is exposed as part of the PROJ.4 library (via the `geodesic.h` header).  Prior to version 4.9.0, the algorithm documented here was used:
 
 Paul D. Thomas, 1970
 "Spheroidal Geodesics, Reference Systems, and Local Geometry"
@@ -88,10 +93,12 @@ http://handle.dtic.mil/100.2/AD0703541
 ### GeographicLib::Geodesic
 
 Charles Karney has written a C++ class to do geodesic calculations and a
-utility !GeodSolve to call it.  See
+utility GeodSolve to call it.  See
  * http://geographiclib.sourceforge.net/geod.html
+
 An online version of GeodSolve is available at
  * http://geographiclib.sourceforge.net/cgi-bin/GeodSolve
+
 This is an attempt to do geodesic calculations "right", i.e.,
  * accurate to round-off (i.e., about 15 nm);
  * inverse solution always succeeds (even for near anti-podal points);
@@ -102,11 +109,13 @@ This is an attempt to do geodesic calculations "right", i.e.,
    area of geodesic polygons to be found);
  * included also is an implementation in terms of elliptic integrals which
    can deal with ellipsoids with 0.01 < b/a < 100.
+
 A Javascript implementation is included, see
  * [geod-calc](http://geographiclib.sourceforge.net/scripts/geod-calc.html),
    a text interface to geodesic calculations;
  * [geod-google](http://geographiclib.sourceforge.net/scripts/geod-google.html),
    a tool for drawing geodesics on Google Maps.
+
 Implementations in [Python](http://pypi.python.org/pypi/geographiclib),
 [MatLab](http://www.mathworks.com/matlabcentral/fileexchange/39108),
 [C](http://geographiclib.sourceforge.net/html/C/),
@@ -131,4 +140,5 @@ For a discussion of this problem see
 The bibliography of papers on the geodesic problem for an ellipsoid is
 available at
  * http://geographiclib.sourceforge.net/geodesic-papers/biblio.html
+
 this includes links to online copies of the papers.
