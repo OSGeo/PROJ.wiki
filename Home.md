@@ -141,7 +141,7 @@ I did the work.  Essentially all work was done by Gerald Evenden.
 ### Other projections libraries/software
 
  * [PROJ4JS](http://www.proj4js.org) - Javascript projections implementation
- * [PROJ4PHP](http://sourceforge.net/projects/proj4php/) - PHP projections implementation
+ * [PROJ4PHP](https://github.com/proj4php/proj4php) - PHP projections implementation
  * [GMT](http://gmt.soest.hawaii.edu) - Generic Mapping Tools, includes reprojection services
  * [GCTPC](http://edc.usgs.gov/pub/software/gctpc): The other widely used projection package from the USGS
  * [Geotrans](http://earth-info.nga.mil/GandG/geotrans): a projections and datum shift program from NIMA/NGA
