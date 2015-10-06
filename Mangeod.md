@@ -13,13 +13,15 @@ SYNOPSIS
        file[s]
 
 DESCRIPTION
-       Geod (direct) and invgeod (inverse)  perform  geodesic  (“Great
-       Circle”)  computations  for determining latitude, longitude and
+       geod (direct) and invgeod (inverse)  perform  geodesic  ("Great
+       Circle")  computations  for determining latitude, longitude and
        back azimuth of a terminus point given a  initial  point  lati‐
        tude,  longitude,  azimuth and distance (direct) or the forward
        and back azimuths and distance between an initial and  terminus
        point  latitudes  and  longitudes  (inverse).   The results are
-       accurate to round off for |f| < 1/50, where f is flattening.
+       accurate to round off for |f| < 1/50, where  f  is  flattening.
+       invgeod  may  not  be  available on all platforms; in this case
+       call geod with the -I option.
 
        The following command-line options can appear in any order:
 
@@ -78,12 +80,14 @@ DESCRIPTION
        between the points.
 
        Input  geographic  coordinates  (latitude  and  longitude)  and
-       azimuthal  data  must  be in DMS format and input distance data
-       must be in units consistent with the ellipsoid  major  axis  or
-       sphere  radius units.  Output geographic coordinates will be in
-       DMS (if the -f switch is not employed) to 0.001" with trailing,
-       zero-valued minute-second fields deleted.  Output distance data
-       will be in the same units as the ellipsoid or sphere radius.
+       azimuthal  data  must  be  in decimal degrees or DMS format and
+       input distance data must be in units consistent with the ellip‐
+       soid  major axis or sphere radius units.  The latitude must lie
+       in the range [-90d,90d].  Output geographic coordinates will be
+       in DMS (if the -f switch is not employed) to 0.001" with trail‐
+       ing, zero-valued minute-second fields deleted.  Output distance
+       data  will  be  in  the  same  units as the ellipsoid or sphere
+       radius.
 
        The Earth's ellipsoidal figure may be selected in the same man‐
        ner as program proj by using +ellps=, +a=, +es=, etc.
@@ -146,7 +150,7 @@ SEE ALSO
        http://geographiclib.sf.net/geodesic-papers/biblio.html
 
 HOME PAGE
-       http://proj.osgeo.org
+       https://github.com/OSGeo/proj.4/wiki
 
 
 
