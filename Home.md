@@ -19,7 +19,7 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
    * [Harn Grids](HarnGrids)
    * [HTDP Grids](HTDPGrids) - NAD83/WGS84 conversion grids based on NOAA/NGS HTDP Model.
    * [Geocentric Datum of Australia AGD66/AGD84](http://www.icsm.gov.au/gda/tech.html)
-   * [Canadian NTv2 grid shift binary](http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst/b3534942-31ea-59cf-bcc3-f8dc4875081a.html) for NAD27 <=> NAD83.
+   * [Canadian NTv2 grid shift binary](http://open.canada.ca/data/en/dataset/b3534942-31ea-59cf-bcc3-f8dc4875081a) for NAD27 <=> NAD83.
    * [German BeTA2007 DHDN GK3 => ETRS89/UTM](http://crs.bkg.bund.de/crseu/crs/descrtrans/BeTA/de_dhdn2etrs_beta.php)
    * [Great Britain's OSTN02_NTv2: OSGB 1936 => ETRS89](http://www.ordnancesurvey.co.uk/business-and-government/help-and-support/navigation-technology/os-net/ostn02-ntv2-format.html)
    * [Austrian Grid](http://www.bev.gv.at/portal/page?_pageid=713,2204753&_dad=portal&_schema=PORTAL) for MGI
