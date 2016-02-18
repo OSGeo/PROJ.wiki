@@ -12,7 +12,7 @@ The required argument `h` is the viewing point (satellite position) height above
 Other arguments include:
 
  * `lon_0`: the subsatellite longitude point
- * `sweep`: the sweep angle axis of the viewing instrument. Can be `x` or `y` (`x` is the default). (*new in 4.8.0*)
+ * `sweep`: the sweep angle axis of the viewing instrument. Can be `x` or `y` (`y` is the default). (*new in 4.8.0*)
 
 The projection coordinate relate to the scanning angle by the following simple relation:
 
@@ -30,4 +30,4 @@ In the image above, the outer-gimbal axis, or sweep-angle axis, is the N/S axis 
 
 This example represents the scanning geometry of the Meteosat series satellite. However, the GOES satellite series use the opposite scanning geometry, with the E/W axis (`x`) as the sweep-angle axis, and the N/S (`y`) as the fixed-angle axis.
 
-The `sweep` argument is used to tell `proj.4` which on which axis the outer-gimbal is rotating. The possible values are `x` or `y`, `x` being the default. Thus, the scanning geometry of the Meteosat series satellite should take `sweep` as `x`, and GOES should take `sweep` as `y`. 
+The `sweep` argument is used to tell `proj.4` which on which axis the outer-gimbal is rotating. The possible values are `x` or `y`, `y` being the default. Thus, the scanning geometry of the Meteosat series satellite should take `sweep` as `x`, and GOES should take `sweep` as `y`. 
