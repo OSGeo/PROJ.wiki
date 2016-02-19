@@ -1,5 +1,6 @@
 ```man
-PROJ(1)                                                                PROJ(1)
+CS2CS(1)        General Commands Manual        CS2CS(1)
+
 
 
 NAME
@@ -85,70 +86,71 @@ DESCRIPTION
        -v     causes  a listing of cartographic control
               parameters tested for  and  used  by  the
               program  to  be  printed  prior  to input
-              data.  Should not be  used  with  the  -T
-              option.
+              data.
 
        The +args run-line arguments are associated with
-       cartographic parameters and  usage  varies  with
-       projection  and  for  a complete description see
-       Cartographic Projection Procedures for the  UNIX
-       Environment—A  User’s Manual ) and supplementary
+       cartographic  parameters  and  usage varies with
+       projection and for a  complete  description  see
+       Cartographic  Projection Procedures for the UNIX
+       Environment—A User's  Manual  and  supplementary
        documentation for Release 4.
 
        The cs2cs program requires two coordinate system
-       definitions.   The  first (or primary is defined
+       definitions.  The first (or primary  is  defined
        based on all projection parameters not appearing
-       after  the +to argument.  All projection parame‐
-       ters appearing after the +to argument  are  con‐
-       sidered  the definition of the second coordinate
+       after the +to argument.  All projection  parame‐
+       ters  appearing  after the +to argument are con‐
+       sidered the definition of the second  coordinate
        system.  If there is no second coordinate system
        defined, a geographic coordinate system based on
        the datum and ellipsoid of the source coordinate
-       system  is  assumed.   Note  that the source and
-       destination coordinate system can both  be  pro‐
+       system is assumed.  Note  that  the  source  and
+       destination  coordinate  system can both be pro‐
        jections, both be geographic, or one of each and
        may have the same or different datums.
 
-       Additional projection control parameters may  be
-       contained  in  two auxilliary control files: the
-       first  is   optionally   referenced   with   the
+       Additional  projection control parameters may be
+       contained in two auxiliary  control  files:  the
+       first   is   optionally   referenced   with  the
        +init=file:id and the second is always processed
        after the name of the projection has been estab‐
-       lished  from either the run-line or the contents
-       of  +init  file.   The   environment   parameter
+       lished from either the run-line or the  contents
+       of   +init   file.   The  environment  parameter
        PROJ_LIB establishes the default directory for a
-       file reference without an absolute  path.   This
-       is  also  used  for  supporting files like datum
+       file  reference  without an absolute path.  This
+       is also used for  supporting  files  like  datum
        shift files.
 
-       One or more files (processed in  left  to  right
-       order)  specify  the source of data to be trans‐
-       formed.  A - will specify the location  of  pro‐
-       cessing  standard input.  If no files are speci‐
-       fied, the input is assumed  to  be  from  stdin.
-       For  input  data  the two data values must be in
-       the first two white space separated  fields  and
-       when  both input and output are ASCII all trail‐
-       ing portions of the input line are  appended  to
+       One  or  more  files (processed in left to right
+       order) specify the source of data to  be  trans‐
+       formed.   A  - will specify the location of pro‐
+       cessing standard input.  If no files are  speci‐
+       fied,  the  input  is  assumed to be from stdin.
+       For input data the two data values  must  be  in
+       the  first  two white space separated fields and
+       when both input and output are ASCII all  trail‐
+       ing  portions  of the input line are appended to
        the output line.
 
-       Input  geographic  data (longitude and latitude)
-       must be in DMS format and input  cartesian  data
-       must  be  in units consistent with the ellipsoid
-       major axis or sphere radius units.  Output  geo‐
-       graphic  coordinates  will  be in DMS (if the -w
-       switch is not employed) and  precise  to  0.001"
-       with  trailing, zero-valued minute-second fields
-       deleted.
+       Input geographic data (longitude  and  latitude)
+       must  be  in  DMS  or decimal degrees format and
+       input cartesian data must be in units consistent
+       with  the  ellipsoid major axis or sphere radius
+       units.  Output geographic coordinates will  nor‐
+       mally be in DMS format (use -f %.12f for decimal
+       degrees with 12 decimal places), while projected
+       (cartesian)   coordinates   will  be  in  linear
+       (meter, feet) units.
+
 
 EXAMPLE
        The following script
              cs2cs +proj=latlong +datum=NAD83
                    +to +proj=utm +zone=10  +datum=NAD27
             -r <<EOF
-             45d15’33.1"   111.5W
+             45d15'33.1"   111.5W
              45d15.551666667N   -111d30
-             +45.25919444444    111d30’000w
+             +45.25919444444    111d30'000w
              EOF
        will  transform the input NAD83 geographic coor‐
        dinates into NAD27 coordinates in the  UTM  pro‐
@@ -159,21 +161,21 @@ EXAMPLE
              1402285.99      5076292.42 0.000
 
 SEE ALSO
-       proj(1U),
+       proj(1),
        Cartographic Projection Procedures for the  UNIX
-       Environment—A  User’s  Manual,  (Evenden,  1990,
+       Environment—A  User's  Manual,  (Evenden,  1990,
        Open-file report 90-284).
        Map Projections Used by  the  U.  S.  Geological
        Survey (Snyder, 1984, USGS Bulletin 1532).
-       Map  Projections—A Working Manual (Synder, 1988,
+       Map  Projections—A Working Manual (Snyder, 1988,
        USGS Prof. Paper 1395).
        An Album of Map Projections (Snyder  &  Voxland,
        1989, USGS Prof. Paper 1453).
 
 HOME PAGE
-       http://www.remotesensing.org/proj
+       https://github.com/OSGeo/proj.4/wiki
 
 
 
-                              2000/03/21 Rel. 4.4                      PROJ(1)
+                  2000/03/21 Rel. 4.4          CS2CS(1)
 ```
