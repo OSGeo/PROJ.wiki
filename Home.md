@@ -135,7 +135,7 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [PROJ.4 VB Wrappers](http://ftp.dfg.ca.gov/Public/BDB/Tools/proj4/proj_api.zip) from Eric G. Miller.
  * [fProj4](http://sourceforge.net/projects/mysqlscientific/files/fPROJ4/) - bindings for proj.4 in MySQL
  * [proj4rb](http://proj4rb.rubyforge.org) - bindings for proj4 in ruby ('proj4rb' gem)
- * [pyproj](http://pypi.python.org/pypi/pyproj/1.9.0) - Python interface (wrapper) for proj4
+ * [pyproj](http://pypi.python.org/pypi/pyproj) - Python interface (wrapper) for proj4
  * [proj4tcl](http://wiki.tcl.tk/41270) - bindings for proj4 in tcl (critcl source)
 
 ### Other projections libraries/software
