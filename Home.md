@@ -137,6 +137,7 @@ I did the work.  Essentially all work was done by Gerald Evenden.
  * [proj4rb](http://proj4rb.rubyforge.org) - bindings for proj4 in ruby ('proj4rb' gem)
  * [pyproj](http://pypi.python.org/pypi/pyproj) - Python interface (wrapper) for proj4
  * [proj4tcl](http://wiki.tcl.tk/41270) - bindings for proj4 in tcl (critcl source)
+ * [proj.xll](https://github.com/jbuonagurio/proj.xll) - Excel add-in for proj.4 map projections
 
 ### Other projections libraries/software
 
