@@ -27,7 +27,7 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
    * [Portuguese grids](http://www.fc.up.pt/pessoas/jagoncal/coordenadas/index.htm) for ED50, Lisbon 1890, Lisbon 1937 and Datum 73
    * [Brazilian grids](http://www.ibge.gov.br/home/geociencias/geodesia/param_transf/default_param_transf.shtm) for datums Corrego Alegre 1961, Corrego Alegre 1970-72, SAD69 and SAD69(96)
    * [South African grid](http://eepublishers.co.za/article/datum-transformations-using-the-ntv2-grid.html) (Cape to Hartebeesthoek94 or WGS84)
-   * [Dutch grid](https://www.kadaster.nl/web/Themas/Registraties/Rijksdriehoeksmeting/Transformatie-van-coordinaten.htm) (Registration required before download)
+   * [Dutch grid](https://www.kadaster.nl/transformatie-van-coordinaten) (Registration required before download)
    * [Hungarian grid](https://github.com/OSGeoLabBp/eov2etrs/) ETRS89 - HD72/EOV (epsg:23700), both horizontal and elevation grids
 
  * Binaries:
