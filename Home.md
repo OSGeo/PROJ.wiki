@@ -37,10 +37,10 @@ The following files are available from the [proj ftp directory](ftp://ftp.remote
    * [PROJ.4 in a Debian Package](http://packages.debian.org/proj)
    * [PROJ.4 as a pkgsrc package](http://pkgsrc.se/misc/proj pkgsrc package)
    * [PROJ.4 Ported to the Delphi (Borland C++) environment](http://www.triplexware.huckfinn.de/geogfix.html#proj)
+   * [MS4W](http://ms4w.com): includes win32 Proj executables
  * Legacy:
    * ftp://ftp.remotesensing.org/proj/from_kai/PROJ.4.3.3.tar.gz: The last PROJ 4.3 release produced by Gerald Evenden (classic PROJ.4)
    * ftp://ftp.remotesensing.org/proj/from_kai/: A snapshot of everything on the kai.er.usgs.gov/pub/PROJ.4 directory as of March/2000
-   * [MS4W](http://ms4w.com): includes win32 Proj executables
 
 ## Documentation
 
