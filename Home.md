@@ -11,7 +11,7 @@ The current development source is available from https://github.com/OSGeo/proj.4
 The following files are available from the [proj ftp directory](ftp://ftp.remotesensing.org/proj) or [HTTP mirror](http://download.osgeo.org/proj/).
 
  * Source Code:
-   * http://download.osgeo.org/proj/proj-4.9.2.tar.gz: Current source release.
+   * http://download.osgeo.org/proj/proj-4.9.3.tar.gz: Current source release.
  * Datum shift grids:
    * http://download.osgeo.org/proj/proj-datumgrid-1.5.zip: US, Canadian, French and New Zealand datum shift grids - unzip in the `nad` directory before configuring to add NAD27/NAD83 and NZGD49 datum conversion
    * [Swiss Grid](SwissGrid)
