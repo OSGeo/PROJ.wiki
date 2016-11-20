@@ -1,5 +1,10 @@
 # PROJ.4 - Cartographic Projections Library
 
+
+***
+This wiki is not actively maintained. We are in the process of moving all documentation to [proj4.org](http://proj4.org/). This wiki and [https://trac.osgeo.org/proj/](trac.osgeo.org/proj) will stay online until the transition phase is over. Once everything is moved to [proj4.org] the old documenation will be removed.
+***
+
 Travis: [![Build Status](https://travis-ci.org/OSGeo/proj.4.svg?branch=master)](https://travis-ci.org/OSGeo/proj.4)
 AppVeyor: [![Build status](https://ci.appveyor.com/api/projects/status/584j49uguwoo5evi?svg=true)](https://ci.appveyor.com/project/OSGeo/proj-4)
 Coverage: [![Coverage Status](https://coveralls.io/repos/OSGeo/proj.4/badge.svg?branch=master)](https://coveralls.io/r/OSGeo/proj.4?branch=master)
@@ -8,7 +13,7 @@ Coverage: [![Coverage Status](https://coveralls.io/repos/OSGeo/proj.4/badge.svg?
 
 The current development source is available from https://github.com/OSGeo/proj.4.git
 
-The following files are available from the [proj ftp directory](ftp://ftp.remotesensing.org/proj) or [HTTP mirror](http://download.osgeo.org/proj/).
+The following files are available from [HTTP mirror](http://download.osgeo.org/proj/).
 
  * Source Code:
    * http://download.osgeo.org/proj/proj-4.9.3.tar.gz: Current source release.
