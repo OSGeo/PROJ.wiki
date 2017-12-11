@@ -1,4 +1,4 @@
-As part of a project to incorporate good support for vertical datum transformation support in [libLAS](http://liblas.org libLAS), I, Frank Warmerdam, have been contracted to incorporate support for vertical datum transformations in PROJ.4 in the sprint of 2010.  This page is intended to collect information on the changes made to PROJ.4, grid shift files, and other notes of interest.
+As part of a project to incorporate good support for vertical datum transformation support in [libLAS](http://liblas.org), Frank Warmerdam has been contracted to incorporate support for vertical datum transformations in PROJ.4 in the spring of 2010.  This page is intended to collect information on the changes made to PROJ.4, grid shift files, and other notes of interest.
 
 ## Objectives
 
@@ -6,9 +6,9 @@ To support transformation between a variety of vertical datums.   At the minimum
 
 ## Preliminary Review
 
-There seems to be a few classes of vertical datums, as described at http://vdatum.noaa.gov/docs/datums.html
+There seems to be a few classes of vertical datums, as [described by the NOAA](http://vdatum.noaa.gov/docs/datums.html).
 
-This is a fairly US oriented treatment, and it is not immediately clear how well it applies worldwide.
+This is a fairly US-oriented treatment, and it is not immediately clear how well it applies worldwide.
 
 ### Ellipsoidal Datums
 
@@ -17,9 +17,9 @@ some datum shifts.
  
 ### Orthometric (Geoidal) Datums
 
-The NAVD88 seems to be related to the geoid rather than to the ellipsoid.  Programs like [VDatum](http://vdatum.noaa.gov VDatum) provide transformations between NAD83/WGS84(transit) and NAVD88 using the geoid shift files.   
+The NAVD88 seems to be related to the geoid rather than to the ellipsoid.  Programs like [VDatum](http://vdatum.noaa.gov) provide transformations between NAD83/WGS84 (transit) and NAVD88 using the geoid shift files.   
 
-Other datums like NGVD29 (the NAD27 equivelent) and IGLD85 (great lakes) are normally computed from WGS84(transit) by first converting to NAVD88 using the geoid file, and then applying an additional grid shift file to the particular datums. 
+Other datums like NGVD29 (the NAD27 equivelent) and IGLD85 (great lakes) are normally computed from WGS84 (transit) by first converting to NAVD88 using the geoid file, and then applying an additional grid shift file to the particular datums. 
 
 ### Tidal Datums
 
