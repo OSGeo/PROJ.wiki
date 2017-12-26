@@ -43,5 +43,5 @@ Includes:
 
 ## Converting to GTX from Ntv2
 
-wget https://s3-ap-southeast-2.amazonaws.com/geoid/AUSGeoid09_V1.01.gsb
+wget https://s3-ap-southeast-2.amazonaws.com/geoid/AUSGeoid09_V1.01.gsb \\
 gdal_translate -of GTX -b 1 AUSGeoid09_V1.01.gsb ausgeoid09.gtx
