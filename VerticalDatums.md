@@ -40,3 +40,7 @@ Includes:
  * Global EGM 2008 2.5 minute Geoid grid converted to .gtx format.
  * USA Geoid grids from 1999, 2003 and 2009.
  * VERTCON NGVD29 to NAVD88 grids.
+
+## Converting to GTX from Ntv2
+
+gdal_translate -of GTX -b 1 AUSGeoid09_V1.01.gsb ausgeoid09.gtx
