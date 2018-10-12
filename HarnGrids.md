@@ -1,3 +1,8 @@
+**WARNING**: the below information regarding the hpgn_ntv2.zip is of historical interest. With PROJ 6, the proj-datumgrid-north-america package will contain those grids, still in the NTv2 format, but with the original values of th .los/.las files, that is to say, without any negation of the offset values. That is those grids from the proj-datumgrid-north-america package, when used with `+proj=hgridshift +grids=XXhpgn.gsb`, will transform from NAD83 to NAD83(HARN)
+
+
+***
+
 With the support of [i-cubed](http://www.i-cubed.com), I (Frank Warmerdam) have written tools to translate the HPGN grids from NOAA/NGS from `.los/.las` format into NTv2 format for convenient use with PROJ.4.  This project included implementing a [.los/.las reader](https://github.com/OSGeo/gdal/tree/trunk/gdal/frmts/raw/loslasdataset.cpp) for GDAL, and an [NTv2 reader/writer](https://github.com/OSGeo/gdal/tree/trunk/gdal/frmts/raw/ntv2dataset.cpp).  Also, a script to do the bulk translation was implemented in https://github.com/OSGeo/gdal/tree/trunk/gdal/swig/python/samples/loslas2ntv2.py.  The command to do the translation was: 
 
 ```bash
