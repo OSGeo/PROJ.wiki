@@ -1,4 +1,4 @@
-**WARNING**: the below information regarding the hpgn_ntv2.zip is of historical interest. With PROJ 6, the proj-datumgrid-north-america package will contain those grids, still in the NTv2 format, but with the original values of th .los/.las files, that is to say, without any negation of the offset values. That is those grids from the proj-datumgrid-north-america package, when used with `+proj=hgridshift +grids=XXhpgn.gsb`, will transform from NAD83 to NAD83(HARN)
+**WARNING**: the below information regarding the hpgn_ntv2.zip is of historical interest. With PROJ 6, the proj-datumgrid-north-america package will contain those grids, still in the NTv2 format, but with the original values of the .los/.las files, that is to say, without any negation of the offset values. That is those grids from the proj-datumgrid-north-america package, when used with `+proj=hgridshift +grids=XXhpgn.gsb`, will transform from NAD83 to NAD83(HARN)
 
 
 ***
