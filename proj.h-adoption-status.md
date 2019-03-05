@@ -6,4 +6,4 @@ APIs.
 | Project name  | `projects.h`      | `proj_api.h`      | `proj.h`      | Comments |
 | ------------- | ----------------- | ----------------- | ------------- | -------- |
 | GDAL          | Removed           | Removed           | Adopted	| 	   |
-
+| PostGIS       | Removed           | Removed           | Adopted       | as of PostGIS 3.0 |
