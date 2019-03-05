@@ -7,3 +7,4 @@ APIs.
 | ------------- | ----------------- | ----------------- | ------------- | -------- |
 | GDAL          | Removed           | Removed           | Adopted	| 	   |
 | PostGIS       | Removed           | Removed           | Adopted       | as of PostGIS 3.0 |
+| R: rgdal, sf  | Removed (parts copied) | Still using  | Not yet       | We're aware of it; @edzer, @rsbivand |
