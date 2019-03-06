@@ -16,4 +16,4 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libspatialite | Unused            | Still using / ?   | ?             | last upstream release is 2015-09 |
 | GRASS GIS     | Unused            | Used only with PROJ 4   | Adopted     | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 
-To document: MapServer, GRASS, QGIS
+To document: MapServer, QGIS
