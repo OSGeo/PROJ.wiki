@@ -6,14 +6,14 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 
 | Project name  | `projects.h`      | `proj_api.h`      | `proj.h`      | Comments |
 | ------------- | ----------------- | ----------------- | ------------- | -------- |
-| GDAL          | Unused            | Removed           | Adopted	| PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
+| GDAL          | Unused            | Removed               | Adopted	        | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
+| GRASS GIS     | Unused            | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 | libgeotiff    | Unused            | Still using / Removed | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
+| libspatialite | Unused            | Still using / ?       | ?                 | last upstream release is 2015-09 |
+| OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | PostGIS       | Removed           | Still using / Removed | Not yet / Adopted | 2.5.1 is using proj_api.h |
-| R: rgdal, sf  | Removed (parts copied) | Still using  | Not yet       | We're aware of it; @edzer, @rsbivand |
-| Cartopy       | Unused            | Still using       | Not yet       | [SciTools/cartopy#1252](https://github.com/SciTools/cartopy/pull/1252) |
-| OGDI          | Removed           | Unused            | N/A           | PROJ dependency removed in OGDI 4.0.0 |
-| shapelib      | Unused            | Removed           | N/A           | PROJ dependency removed in shapelib 1.5.0 |
-| libspatialite | Unused            | Still using / ?   | ?             | last upstream release is 2015-09 |
-| GRASS GIS     | Unused            | Used only with PROJ 4   | Adopted     | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
+| R: rgdal, sf  | Removed (parts copied) | Still using      | Not yet           | We're aware of it; @edzer, @rsbivand |
+| shapelib      | Unused            | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
+
 
 To document: MapServer, QGIS
