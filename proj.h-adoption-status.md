@@ -1,13 +1,14 @@
 This page tracks the PROJ API status of downstream projects. With `projects.h` removed
 from PROJ in version 6 and `proj_api.h` scheduled for removal in version 7 it is
 important to have an overview of projects that are still depending on deprecated
-APIs.
+APIs.  Because packaging systems and most users use releases, but fixes are made in the development version, cells contain two values.  The first is for the most recent format release, and the second for the tip of master/trunk.
+
 
 | Project name  | `projects.h`      | `proj_api.h`      | `proj.h`      | Comments |
 | ------------- | ----------------- | ----------------- | ------------- | -------- |
 | GDAL          | Unused            | Removed           | Adopted	| PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
 | libgeotiff    | Unused            | Removed           | Adopted       | in to be released libgeotiff 1.5.0 |
-| PostGIS       | Removed           | Removed           | Adopted       | as of PostGIS 3.0 |
+| PostGIS       | Removed           | Still using / Removed           | Not yet / Adopted       | 2.5.1 is using prjoj_api.h |
 | R: rgdal, sf  | Removed (parts copied) | Still using  | Not yet       | We're aware of it; @edzer, @rsbivand |
 | Cartopy       | Unused            | Still using       | Not yet       | [SciTools/cartopy#1252](https://github.com/SciTools/cartopy/pull/1252) |
 | OGDI          | Removed           | Unused            | N/A           | PROJ dependency removed in OGDI 4.0.0 |
