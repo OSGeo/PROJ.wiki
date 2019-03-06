@@ -8,3 +8,4 @@ APIs.
 | GDAL          | Removed           | Removed           | Adopted	| 	   |
 | PostGIS       | Removed           | Removed           | Adopted       | as of PostGIS 3.0 |
 | R: rgdal, sf  | Removed (parts copied) | Still using  | Not yet       | We're aware of it; @edzer, @rsbivand |
+| Cartopy       | Unused            | Still using       | Not yet       | [SciTools/cartopy#1252](https://github.com/SciTools/cartopy/pull/1252) |
