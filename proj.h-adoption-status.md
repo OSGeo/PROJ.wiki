@@ -11,7 +11,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libgeotiff    | Unused            | Still using / Removed | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
 | libspatialite | Unused            | Still using / ?       | ?                 | last upstream release is 2015-09 |
 | OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
-| PostGIS       | Removed           | Still using / Removed | Not yet / Adopted | 2.5.1 is using proj_api.h |
+| PostGIS       | Removed           | Still using / Removed | Not yet / Adopted | 2.5.2 is using proj_api.h |
 | pyproj        | Removed           | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | R: rgdal, sf  | Removed (parts copied) | Still using      | Not yet           | We're aware of it; @edzer, @rsbivand |
 | shapelib      | Unused            | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
