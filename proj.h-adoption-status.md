@@ -14,6 +14,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libspatialite | Unused            | Still used            | Not yet           | last upstream release is 2015-09<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
 | octproj       | Unused            | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
+| osm2pgsql     | Unused            | Still used            | Not yet           | Uses PROJ via libosmium |
 | PostGIS       | Removed           | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
 | pyproj        | Removed           | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | R: rgdal, sf  | Removed (parts copied) | Still used       | Not yet           | We're aware of it; @edzer, @rsbivand |
