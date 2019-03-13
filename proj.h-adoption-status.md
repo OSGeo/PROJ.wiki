@@ -19,6 +19,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | Mapserver        | Used by PHP MapScript | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
 | Merkaartor       | Unused                | Still used            | Not yet           | Last upstream release on 2016-09-06<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/178) |
 | Metview          | Unused                | Still used            | Not yet           | [Upstream issue tracker is broken](https://confluence.ecmwf.int/display/METV/Known+bugs+or+issues) |
+| NCL              | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
 | octproj          | Unused                | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI             | Removed               | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | osm2pgsql        | Unused                | Still used            | Not yet           | Uses PROJ via libosmium |
