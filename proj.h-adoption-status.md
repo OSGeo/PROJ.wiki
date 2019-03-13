@@ -37,4 +37,5 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | SUMO                    | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)
 | survex                  | Unused                 | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
+| Thuban                  | Unused                 | Still used            | Not yet           | Last upstream release on 2009-09-21 |
 | XyGrib                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
