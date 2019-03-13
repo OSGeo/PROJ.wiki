@@ -21,6 +21,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | pyproj        | Removed           | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | R: rgdal, sf  | Removed (parts copied) | Still used       | Not yet           | We're aware of it; @edzer, @rsbivand |
 | shapelib      | Unused            | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
+| sosi2osm      | Unused            | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
 
 
 To document: MapServer, QGIS
