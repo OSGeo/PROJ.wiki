@@ -7,6 +7,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | Project name  | `projects.h`      | `proj_api.h`      | `proj.h`      | Comments |
 | ------------- | ----------------- | ----------------- | ------------- | -------- |
 | GDAL          | Unused            | Removed               | Adopted	        | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
+| gpx2shp       | Still used        | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
 | GRASS GIS     | Unused            | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 | libgeotiff    | Unused            | Still using / Removed | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
 | libosmium     | Unused            | Still using           | Not yet           | [upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
