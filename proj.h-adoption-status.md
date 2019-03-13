@@ -5,7 +5,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 
 | Project name            | `projects.h`           | `proj_api.h`          | `proj.h`          | Comments |
 | ----------------------- | ---------------------- | --------------------- | ----------------- | -------- |
-| Cartopy                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/SciTools/cartopy/issues/1140) |
+| Cartopy                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/SciTools/cartopy/issues/1140)<br/>[PR: SciTools/cartopy#1252](https://github.com/SciTools/cartopy/pull/1252)  |
 | CDO                     | Removed                | Still used            | Not yet           | [Upstream doesn't seem to have an issue tracker](https://code.mpimet.mpg.de/projects/cdo) |
 | GDAL                    | Unused                 | Removed               | Adopted           | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
 | Geo::Proj4              | Still used             | Not yet               | Not yet           | Uses embedded copy of PROJ 4.8.0 by default |
