@@ -10,11 +10,12 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | gpx2shp       | Still used        | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
 | GRASS GIS     | Unused            | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 | libgeotiff    | Unused            | Still used / Removed  | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
-| libosmium     | Unused            | Still used            | Not yet           | [upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
-| libspatialite | Unused            | Still used            | Not yet           | last upstream release is 2015-09<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
+| libosmium     | Unused            | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
+| libspatialite | Unused            | Still used            | Not yet           | Last upstream release is 2015-09<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
 | octproj       | Unused            | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | osm2pgsql     | Unused            | Still used            | Not yet           | Uses PROJ via libosmium |
+| PDL           | Still used        | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/PDLPorters/pdl/issues/230) |
 | PostGIS       | Removed           | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
 | pyproj        | Removed           | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | R: rgdal, sf  | Removed (parts copied) | Still used       | Not yet           | We're aware of it; @edzer, @rsbivand |
