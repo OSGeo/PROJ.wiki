@@ -15,6 +15,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libosmium        | Unused            | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
 | libspatialite    | Unused            | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
 | Magics           | Unused            | Still used            | Not yet           | [No upstream issue yet](https://jira.ecmwf.int/projects/SUP/issues) |
+| Mapnik           | Unused            | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
 | octproj          | Unused            | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI             | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | osm2pgsql        | Unused            | Still used            | Not yet           | Uses PROJ via libosmium |
