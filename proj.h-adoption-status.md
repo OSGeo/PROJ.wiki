@@ -12,6 +12,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libgeotiff    | Unused            | Still used / Removed  | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
 | libosmium     | Unused            | Still used            | Not yet           | [upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
 | libspatialite | Unused            | Still used            | Not yet           | last upstream release is 2015-09<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
+| octproj       | Unused            | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | PostGIS       | Removed           | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
 | pyproj        | Removed           | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
