@@ -33,6 +33,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | pyspatialite            | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | python-mapnik           | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | QMapShack               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://bitbucket.org/maproom/qmapshack/issues/438) |
+| R: lwgeom               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)
 | R: rgdal, sf            | Removed (parts copied) | Still used            | Not yet           | We're aware of it; @edzer, @rsbivand |
 | SAGA                    | Still used             | Not yet               | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)
 | shapelib                | Unused                 | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
