@@ -23,6 +23,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | shapelib      | Unused            | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
 | sosi2osm      | Unused            | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
 | survex        | Unused            | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
+| XyGrib        | Unused            | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
 
 
 To document: MapServer, QGIS
