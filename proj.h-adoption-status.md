@@ -3,36 +3,37 @@ from PROJ in version 6 and `proj_api.h` scheduled for removal in version 7 it is
 important to have an overview of projects that are still depending on deprecated
 APIs.  Because packaging systems and most users use releases, but fixes are made in the development version, cells contain two values.  The first is for the most recent format release, and the second for the tip of master/trunk.
 
-| Project name     | `projects.h`          | `proj_api.h`          | `proj.h`          | Comments |
-| ---------------- | --------------------- | --------------------- | ----------------- | -------- |
-| Cartopy          | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/SciTools/cartopy/issues/1140) |
-| CDO              | Removed               | Still used            | Not yet           | [Upstream doesn't seem to have an issue tracker](https://code.mpimet.mpg.de/projects/cdo) |
-| GDAL             | Unused                | Removed               | Adopted	   | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
-| Geo::Proj4       | Still used            | Not yet               | Not yet           | Uses embedded copy of PROJ 4.8.0 by default |
-| gpx2shp          | Still used            | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
-| GRASS GIS        | Unused                | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
-| libgeotiff       | Unused                | Still used / Removed  | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
-| libosmium        | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
-| libspatialite    | Unused                | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
-| Magics           | Unused                | Still used            | Not yet           | [No upstream issue yet](https://jira.ecmwf.int/projects/SUP/issues) |
-| Mapnik           | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
-| Mapserver        | Used by PHP MapScript | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
-| Merkaartor       | Unused                | Still used            | Not yet           | Last upstream release on 2016-09-06<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/178) |
-| Metview          | Unused                | Still used            | Not yet           | [Upstream issue tracker is broken](https://confluence.ecmwf.int/display/METV/Known+bugs+or+issues) |
-| NCL              | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
-| octproj          | Unused                | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
-| OGDI             | Removed               | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
-| osm2pgsql        | Unused                | Still used            | Not yet           | Uses PROJ via libosmium |
-| PDL              | Still used            | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/PDLPorters/pdl/issues/230) |
-| PostGIS          | Removed               | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
-| pyproj           | Unused                | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
-| pyspatialite     | Unused                | Still used            | Not yet           | Uses PROJ via libspatialite |
-| R: rgdal, sf     | Removed (parts copied) | Still used       | Not yet           | We're aware of it; @edzer, @rsbivand |
-| shapelib         | Unused                | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
-| sosi2osm         | Unused                | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
-| spatialite_gui   | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
-| spatialite-tools | Unused                | Still used            | Not yet           | Uses PROJ via libspatialite |
-| survex           | Unused                | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
-| XyGrib           | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
+| Project name            | `projects.h`          | `proj_api.h`          | `proj.h`          | Comments |
+| ----------------------- | --------------------- | --------------------- | ----------------- | -------- |
+| Cartopy                 | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/SciTools/cartopy/issues/1140) |
+| CDO                     | Removed               | Still used            | Not yet           | [Upstream doesn't seem to have an issue tracker](https://code.mpimet.mpg.de/projects/cdo) |
+| GDAL                    | Unused                | Removed               | Adopted	   | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
+| Geo::Proj4              | Still used            | Not yet               | Not yet           | Uses embedded copy of PROJ 4.8.0 by default |
+| gpx2shp                 | Still used            | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
+| GRASS GIS               | Unused                | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
+| libgeotiff              | Unused                | Still used / Removed  | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
+| libosmium               | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
+| libspatialite           | Unused                | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
+| Magics                  | Unused                | Still used            | Not yet           | [No upstream issue yet](https://jira.ecmwf.int/projects/SUP/issues) |
+| Mapnik                  | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
+| Mapserver               | Used by PHP MapScript | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
+| Merkaartor              | Unused                | Still used            | Not yet           | Last upstream release on 2016-09-06<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/178) |
+| Metview                 | Unused                | Still used            | Not yet           | [Upstream issue tracker is broken](https://confluence.ecmwf.int/display/METV/Known+bugs+or+issues) |
+| NCL                     | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
+| octproj                 | Unused                | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
+| OGDI                    | Removed               | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
+| OpenOrienteering Mapper | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/OpenOrienteering/mapper/issues/1214) |
+| osm2pgsql               | Unused                | Still used            | Not yet           | Uses PROJ via libosmium |
+| PDL                     | Still used            | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/PDLPorters/pdl/issues/230) |
+| PostGIS                 | Removed               | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
+| pyproj                  | Unused                | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
+| pyspatialite            | Unused                | Still used            | Not yet           | Uses PROJ via libspatialite |
+| R: rgdal, sf            | Removed (parts copied) | Still used       | Not yet           | We're aware of it; @edzer, @rsbivand |
+| shapelib                | Unused                | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
+| sosi2osm                | Unused                | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
+| spatialite_gui          | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
+| spatialite-tools        | Unused                | Still used            | Not yet           | Uses PROJ via libspatialite |
+| survex                  | Unused                | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
+| XyGrib                  | Unused                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
 
 To document: MapServer, QGIS
