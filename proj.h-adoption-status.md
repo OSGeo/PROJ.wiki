@@ -3,10 +3,10 @@ from PROJ in version 6 and `proj_api.h` scheduled for removal in version 7 it is
 important to have an overview of projects that are still depending on deprecated
 APIs.  Because packaging systems and most users use releases, but fixes are made in the development version, cells contain two values.  The first is for the most recent format release, and the second for the tip of master/trunk.
 
-
-| Project name  | `projects.h`      | `proj_api.h`      | `proj.h`      | Comments |
-| ------------- | ----------------- | ----------------- | ------------- | -------- |
+| Project name  | `projects.h`      | `proj_api.h`          | `proj.h`          | Comments |
+| ------------- | ----------------- | --------------------- | ----------------- | -------- |
 | GDAL          | Unused            | Removed               | Adopted	        | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
+| Geo::Proj4    | Still used        | Not yet               | Not yet           | Uses embedded copy of PROJ 4.8.0 by default |
 | gpx2shp       | Still used        | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
 | GRASS GIS     | Unused            | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 | libgeotiff    | Unused            | Still used / Removed  | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
