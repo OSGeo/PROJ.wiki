@@ -31,6 +31,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | PostGIS                 | Removed                | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
 | pyproj                  | Unused                 | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | pyspatialite            | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
+| python-mapnik           | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | QMapShack               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://bitbucket.org/maproom/qmapshack/issues/438) |
 | R: rgdal, sf            | Removed (parts copied) | Still used            | Not yet           | We're aware of it; @edzer, @rsbivand |
 | SAGA                    | Still used             | Not yet               | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)
