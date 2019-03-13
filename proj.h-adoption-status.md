@@ -35,7 +35,6 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | sosi2osm                | Unused                 | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
 | spatialite_gui          | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
 | spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
+| SUMO                    | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)
 | survex                  | Unused                 | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
 | XyGrib                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
-
-To document: MapServer, QGIS
