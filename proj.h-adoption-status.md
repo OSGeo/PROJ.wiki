@@ -9,7 +9,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | GDAL          | Unused            | Removed               | Adopted	        | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 2.5.0 (~ May 2019) |
 | GRASS GIS     | Unused            | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
 | libgeotiff    | Unused            | Still using / Removed | Not yet / Adopted | 1.4.3 / in to be released libgeotiff 1.5.0 |
-| libosmium     | Unused            | Still using           | Not yet           | [upstream issue about PPROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
+| libosmium     | Unused            | Still using           | Not yet           | [upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
 | libspatialite | Unused            | Still using           | Not yet           | last upstream release is 2015-09<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
 | OGDI          | Removed           | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | PostGIS       | Removed           | Still using / Removed | Not yet / Adopted | 2.5.2 is using proj_api.h |
