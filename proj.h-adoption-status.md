@@ -32,7 +32,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | pyproj                  | Unused                 | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | pyspatialite            | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | python-mapnik           | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
-| QGIS                    | Unused                 | Still used            | Adopted           | 3.4.x supports proj.h |
+| QGIS                    | Unused                 | Still used            | Adopted partially | 3.4.x can use proj.h |
 | QMapShack               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://bitbucket.org/maproom/qmapshack/issues/438) |
 | R: lwgeom               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)
 | R: rgdal, sf            | Removed (parts copied) | Still used            | Not yet           | We're aware of it; @edzer, @rsbivand |
