@@ -45,6 +45,6 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | survex                  | Unused                 | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
 | Therion                 | Unused                 | Still used            | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
 | Thuban                  | Still used             | Still used            | Not yet           | Last upstream release on 2009-09-21 |
-| VTK                     | Still used             | Still used            | Not yet           | [Upstream issue tracker OAuth login is broken](https://gitlab.kitware.com/vtk/vtk/issues) |
+| VTK                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554) |
 | Xastir                  | Removed                | Removed               | N/A               | [Upstream issue about PROJ 6.0.0 support](https://github.com/Xastir/Xastir/issues/47) |
 | XyGrib                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
