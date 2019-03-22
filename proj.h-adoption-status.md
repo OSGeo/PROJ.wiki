@@ -25,7 +25,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | node-mapnik             | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | octproj                 | Unused                 | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
 | OGDI                    | Removed                | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
-| OpenOrienteering Mapper | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/OpenOrienteering/mapper/issues/1214) |
+| OpenOrienteering Mapper | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/OpenOrienteering/mapper/issues/1214)<br/>[PR #1218 - Use PROJ 5.1 API](https://github.com/OpenOrienteering/mapper/pull/1218) |
 | osm2pgsql               | Unused                 | Still used            | Not yet           | Uses PROJ via libosmium<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/osm2pgsql/issues/922) |
 | PDL                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/PDLPorters/pdl/issues/230) |
 | PostGIS                 | Removed                | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
