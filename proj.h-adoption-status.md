@@ -42,7 +42,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | spatialite_gui          | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
 | spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | SUMO                    | Unused                 | Still used / Unused   | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)<br/>
-| survex                  | Unused                 | Still used            | Not yet           | [No upstream issue yet](https://trac.survex.com/report/1) |
+| survex                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://trac.survex.com/ticket/102) |
 | Therion                 | Unused                 | Still used            | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
 | Thuban                  | Still used             | Still used            | Not yet           | Last upstream release on 2009-09-21 |
 | VTK                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554) |
