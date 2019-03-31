@@ -15,7 +15,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | LAMMPS                  | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
 | libgeotiff              | Unused                 | Removed               | Adopted           | 1.5.0 first version to use proj.h |
 | libosmium               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
-| libspatialite           | Unused                 | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
+| libspatialite           | Unused                 | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
 | Magics                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | Mapnik                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
 | Mapserver               | Used by PHP MapScript  | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
