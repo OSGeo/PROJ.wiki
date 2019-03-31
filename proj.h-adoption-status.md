@@ -16,11 +16,11 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libgeotiff              | Unused                 | Removed               | Adopted           | 1.5.0 first version to use proj.h |
 | libosmium               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
 | libspatialite           | Unused                 | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[upstream issue for proj.h support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
-| Magics                  | Unused                 | Still used            | Not yet           | [No upstream issue yet](https://jira.ecmwf.int/projects/SUP/issues) |
+| Magics                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | Mapnik                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
 | Mapserver               | Used by PHP MapScript  | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
 | Merkaartor              | Unused                 | Still used            | Not yet           | Last upstream release on 2016-09-06<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/178) |
-| Metview                 | Unused                 | Still used            | Not yet           | [Upstream issue tracker is broken](https://confluence.ecmwf.int/display/METV/Known+bugs+or+issues) |
+| Metview                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | NCL                     | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
 | node-mapnik             | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | octproj                 | Unused                 | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
