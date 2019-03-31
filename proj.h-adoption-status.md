@@ -23,7 +23,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | Metview                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | NCL                     | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
 | node-mapnik             | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
-| octproj                 | Unused                 | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/) |
+| octproj                 | Unused                 | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/)<br/>[Upstream issue about PROJ 6.0.0 support](https://savannah.gnu.org/bugs/index.php?56039) |
 | OGDI                    | Removed                | Unused                | N/A               | PROJ dependency removed in OGDI 4.0.0 |
 | OpenOrienteering Mapper | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/OpenOrienteering/mapper/issues/1214)<br/>[PR #1218 - Use PROJ 5.1 API](https://github.com/OpenOrienteering/mapper/pull/1218) |
 | osm2pgsql               | Unused                 | Still used            | Not yet           | Uses PROJ via libosmium<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/osm2pgsql/issues/922) |
