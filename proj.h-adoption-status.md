@@ -35,7 +35,8 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | QGIS                    | Unused                 | Still used            | Adopted partially | 3.4.x can use proj.h |
 | QMapShack               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://bitbucket.org/maproom/qmapshack/issues/438) |
 | R: lwgeom               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)<br/>Fixed on GitHub, not yet on CRAN |
-| R: rgdal, sf            | Removed (parts copied) | Still used            | Not yet           | Fixed on GitHub/r-forge, still to be submitted to CRAN; @edzer, @rsbivand |
+| R: rgdal                | Removed (parts copied) | Still used            | Not yet           | Fixed on GitHub/r-forge, still to be submitted to CRAN; @edzer, @rsbivand |
+| R: sf                   | Removed (parts copied) | Still used            | Adopted           | 0.7-4 supports proj.h |
 | SAGA                    | Still used             | Not yet               | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)
 | shapelib                | Unused                 | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
 | sosi2osm                | Unused                 | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
