@@ -44,7 +44,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | SUMO                    | Unused                 | Still used / Unused   | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)<br/>
 | survex                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://trac.survex.com/ticket/102) |
-| Therion                 | Unused                 | Still used            | Adopted           | 5.4.4 supports proj.h for PROJ 6 & proj_api.h for PROJ 5<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
+| Therion                 | Unused                 | Still used            | Adopted           | 5.4.4 supports proj.h for PROJ >= 5 & proj_api.h for PROJ < 5<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
 | Thuban                  | Still used             | Still used            | Not yet           | Last upstream release on 2009-09-21 |
 | VTK                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554) |
 | Xastir                  | Removed                | Removed               | N/A               | [Upstream issue about PROJ 6.0.0 support](https://github.com/Xastir/Xastir/issues/47) |
