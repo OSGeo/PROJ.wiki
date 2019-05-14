@@ -14,28 +14,28 @@ Open
 
 1. Open: projects are expected to function in an open and public manner
 and include:
-   * [ ] Open source license (s): comment_here
-   * [ ] Open communication channels: comment_here
-   * [ ] Open decision making process:  comment_here
+   * [x] Open source license (s): MIT License
+   * [x] Open communication channels: Mailing list, Gitter
+   * [x] Open decision making process: Decisions are taken based on mailing list communications. The Project Steering Commitee has final say.
 2. Active and healthy community:
-   * [ ] The project should have a community of developers and users who
+   * [x] The project should have a community of developers and users who
     actively collaborate and support each other in a healthy way.
      * comment_here
-   * [ ] Long term viability of the project is demonstrated by showing
+   * [x] Long term viability of the project is demonstrated by showing
      participation and direction from multiple developers, who come from
      multiple organisations.
-     * comment_here
+     * PROJ has existed for 30+ years. The project has handful of core developers and as many occasional contributors. The developers are spread across almost as many organisations as there are developers attached to the project.
 
 Copyright and License
 ---------------------
 
 1. All project source code is available under an Open Source
 license.
-   * [ ] [XYZ License Page](link_to_license)
+   * [x] [MIT](https://github.com/OSGeo/proj.4/blob/master/COPYING)
 
 2. Project documentation is available under an open license.
-   * [ ] [User Manual](link_to_user_manual)
-   * [ ] [License of user Manual](link_to_license_user_manual)
+   * [x] [User Manual](https://proj4.org/index.html)
+   * [x] [License of user Manual](https://github.com/OSGeo/proj.4/blob/master/COPYING)
 
 3. The project code, documentation and data has been adequately
 vetted to assure it is all properly licensed, and a copyright notice
@@ -54,11 +54,11 @@ Process
 -------
 
 1. The project has code under configuration management:   
-   * [ ] comment_here
+   * [x] GitHub: https://github.com/OSGeo/proj.4
 
 2. The project uses an issue tracker and keeps the status of the
 issue tracker up to date:   
-   * [ ] comment_here
+   * [x] https://github.com/OSGeo/proj.4/issues
 
 3. The project has documented its management processes:
    * [ ] comment_here
