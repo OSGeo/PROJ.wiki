@@ -61,7 +61,7 @@ issue tracker up to date:
    * [x] https://github.com/OSGeo/proj.4/issues
 
 3. The project has documented its management processes:
-   * [ ] comment_here
+   * [x] [https://proj4.org/community/rfc/rfc-1.html](RFC1) 
 
 Documentation
 -------------
