@@ -1,6 +1,6 @@
 Quick notes on setting up basic environment for building PROJ with Visual Studio 2017 or 2019 using:
 
-* [cmake](https://cmake.org/cmake/help/latest/manual/cmake.1.html) to configure
+* [cmake](https://cmake.org/cmake/help/latest/manual/cmake.1.html) to configure and build
 * [ctest](https://cmake.org/cmake/help/latest/manual/ctest.1.html) to run tests
 * [vcpkg](https://github.com/Microsoft/vcpkg) to install SQLite3 dependency
 
