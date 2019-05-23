@@ -25,7 +25,7 @@ D:\vcpkg> vcpkg.exe install sqlite3[core,tool]:x64-windows
 D:\> git clone https://github.com/OSGeo/proj.4.git
 D:\> cd proj.4
 D:\proj.4> cmake -S . -B _build.vs2019 -DCMAKE_TOOLCHAIN_FILE=D:\vcpkg\scripts\buildsystems\vcpkg.cmake
-D:\proj.4> cmake --build _build.vs2019 --config Debug   -j 8
+D:\proj.4> cmake --build _build.vs2019 --config Debug -j 8
 ```
 
 ## Build PROJ
