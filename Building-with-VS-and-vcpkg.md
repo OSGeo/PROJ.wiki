@@ -1,4 +1,4 @@
-# Notes on building with VS 2017, 2019
+# Building with VS and vcpkg
 
 Quick notes on setting up basic environment for building PROJ with Visual Studio 2017 or 2019 using:
 
