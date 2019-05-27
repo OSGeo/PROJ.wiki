@@ -28,7 +28,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | OpenOrienteering Mapper | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/OpenOrienteering/mapper/issues/1214)<br/>[PR #1218 - Use PROJ 5.1 API](https://github.com/OpenOrienteering/mapper/pull/1218) |
 | osm2pgsql               | Unused                 | Still used            | Not yet           | Uses PROJ via libosmium<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/osm2pgsql/issues/922) |
 | PDL                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/PDLPorters/pdl/issues/230) |
-| PostGIS                 | Removed                | Still used / Removed  | Not yet / Adopted | 2.5.2 is using proj_api.h |
+| PostGIS                 | Removed                | Still used            | Adopted           | 2.5.2 is using proj_api.h<br/>Version 3.0.0 supports proj.h in addition to proj_api.h |
 | pyproj                  | Unused                 | Removed               | Adopted           | Version 2.0.0 supports & requires PROJ 6 |
 | pyspatialite            | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | python-mapnik           | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
