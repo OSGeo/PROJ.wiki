@@ -37,7 +37,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | R: lwgeom               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)<br/>Fixed on GitHub, not yet on CRAN |
 | R: rgdal                | Removed (parts copied) | Still used            | Not yet           | Fixed on GitHub/r-forge, still to be submitted to CRAN; @edzer, @rsbivand |
 | R: sf                   | Removed (parts copied) | Still used            | Adopted           | 0.7-4 supports proj.h |
-| SAGA                    | Still used             | Not yet               | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)
+| SAGA                    | Still used             | Not yet               | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)<br/>7.0.3 supports PROJ 6 |
 | shapelib                | Unused                 | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
 | sosi2osm                | Unused                 | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
 | spatialite_gui          | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
