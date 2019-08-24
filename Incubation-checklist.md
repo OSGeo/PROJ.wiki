@@ -114,7 +114,7 @@ Marketing
 with the incubation criteria listed in the OSGeo Marketing Committee’s
 Marketing Artefacts.
   * [ ] OSGeo Live - comment_here
-  * [ ] Logo - comment_here
+  * [ x ] Logo - Added to the docs
 
 2. Ideally, stable version (s) of executable applications are
 bundled with appropriate distributions.
