@@ -46,6 +46,6 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | survex                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://trac.survex.com/ticket/102) |
 | Therion                 | Unused                 | Still used            | Adopted           | 5.4.4 supports proj.h for PROJ >= 5 & proj_api.h for PROJ < 5<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
 | Thuban                  | Still used             | Still used            | Not yet           | Last upstream release on 2009-09-21 |
-| VTK                     | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554) |
+| VTK                     | Still used             | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554). It seems a different solution, supporting both 4,5 & 6, has been [merged now](https://gitlab.kitware.com/vtk/vtk/merge_requests/5582) |
 | Xastir                  | Removed                | Removed               | N/A               | [Upstream issue about PROJ 6.0.0 support](https://github.com/Xastir/Xastir/issues/47) |
 | XyGrib                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
