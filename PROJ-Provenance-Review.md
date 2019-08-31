@@ -16,11 +16,11 @@ List or reference a table of included libraries and/or components. Include:
 * Ok? (Yes/No/Black - implies not checked yet)
 * Comment(s)
 
-| Library | License | Compatible? | Included in core? | Issue(s)? | OK? | Comments |
-|---------|---------|-------------|-------------------|-----------|-----|----------|
-|         |         |             |                   |           |     |          |
-|         |         |             |                   |           |     |          |
-|         |         |             |                   |           |     |          |
+| Library       | License       | Compatible? | Included in core? | Issue(s)? | OK? | Comments |
+|---------------|---------------|-------------|-------------------|-----------|-----|----------|
+| SQLite        | Public Domain | Yes         | No                |           | Yes |          |
+| nlohmann/json | MIT           | Yes         | Yes               |           | Yes |          |
+| lrucache11    | BSD           | Yes         | Yes               |           | Yes | License and author is attributed in the [relevant source file](https://github.com/OSGeo/PROJ/blob/master/include/proj/internal/lru_cache.hpp) |
 
 # Source Files
 
