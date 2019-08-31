@@ -41,7 +41,7 @@ license.
 3. The project code, documentation and data has been adequately
 vetted to assure it is all properly licensed, and a copyright notice
 included.
-   * [ ] [Provenance Review](link_to_provenance_review)
+   * [ ] [Provenance Review](https://github.com/OSGeo/PROJ/wiki/PROJ-Provenance-Review)
 
 4. The project maintains a list of all copyright holders identified
 in the Provenance Review Document.   
