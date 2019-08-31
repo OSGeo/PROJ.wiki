@@ -1,3 +1,5 @@
+See the guidelines for the provenance review here: https://wiki.osgeo.org/wiki/Code_Provenance_Review
+
 # Project History
 
 _Summarise the history of the source code, including discussion about code ownership and license over time._
