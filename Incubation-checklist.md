@@ -67,20 +67,21 @@ Documentation
 -------------
 
 1. The project has user documentation
-   * [ ] Including sufficient detail to guide a new user through
+   * [x] Including sufficient detail to guide a new user through
      performing the core functionality provided by the application:
-     * comment_here
+     * The PROJ documentation is found at the project website provided in the [Using PROJ section](https://proj.org/usage/index.html) and [Applications section](https://proj.org/apps/index.html).
 
 2. The project has developer documentation:
-   * [ ] [Developers Documentation](link _to_developers_documentation)
-   * [ ] Including checkout and build instructions:
-      * [Check out and build instructions](link _to_checkout_build_instructions)
-   * [ ] Including commented code, ideally published for developer use.
-      * comment_here
-   * [ ] Providing sufficient detail for an experience programmer to
+   * [x] [Developers Documentation](https://proj.org/development/index.html)
+   * [x] Including checkout and build instructions:
+      * The documentation describes how to build the official releases from source code as part of the [installation section](https://proj.org/install.html#compilation-and-installation-from-source-code)
+      * The project [README](https://github.com/OSGeo/PROJ/blob/master/README.md) details how to build PROJ from the git repository.
+   * [x] Including commented code, ideally published for developer use.
+      * Det [development section](https://proj.org/development/index.html) of the documentation includes commented examples of using the PROJ API. Additionally, many code examples can be found the test suite and the command line applications that are bundled with PROJ.
+   * [x] Providing sufficient detail for an experience programmer to
     contribute patches or a new module in accordance with the project’s
     programming conventions.
-      * comment_here
+      * General contributor guidelines are published [here](https://proj.org/community/contributing.html) and guidelines for code contributions are available [here](https://proj.org/community/code_contributions.html).
 
 Release Procedure
 -----------------
