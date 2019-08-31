@@ -87,17 +87,17 @@ Release Procedure
 -----------------
 
 1. The project follows a defined release process:
-   * [ ] comment_here
-   * [ ] Which includes execution of the testing process before releasing
+   * [x] The release process is detailed in the [HOWTO-RELEASE document](https://github.com/OSGeo/PROJ/blob/master/HOWTO-RELEASE)
+   * [x] Which includes execution of the testing process before releasing
     a stable release.
-     * comment_here
+     * Every commit to the PROJ GitHub repository triggers a number of Continuous Integration tests across several services and operating systems. Releases are only prepared when all test targets pass. In addition to the CI systems the community tests release candidates before a final release, which increases the scope of the testing significantly.
 
 2. The project follows a documented testing process.
-   * [ ] comment_here
-   * [ ] comment_here
+   * [x] Tests are located in the [test](https://github.com/OSGeo/PROJ/tree/master/test) directory. Running the tests are generally run by issuing the ``make check`` or ``ctest`` commands (depending on the build system used).
+   * [x] An example of a elaborate test run is found in the [Travis setup file](https://github.com/OSGeo/PROJ/blob/master/travis/install.sh)
 
 3. Release and testing processes provide sufficient detail for an experienced programmer to follow.
-   * [ ] comment_here
+   * [x] The complete release procedure is detailed in [HOWTO-RELEASE]([HOWTO-RELEASE document](https://github.com/OSGeo/PROJ/blob/master/HOWTO-RELEASE))
 
 OSGeo Committees and Community
 ==============================
@@ -106,7 +106,7 @@ Board
 -----
 
 1. Provide a Project Officer as a contract point:
-   * [ ] comment_here
+   * [x] Kristian Evers
 
 Marketing
 ---------
