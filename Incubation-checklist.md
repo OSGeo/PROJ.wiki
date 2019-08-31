@@ -119,25 +119,25 @@ Marketing Artefacts.
 
 2. Ideally, stable version (s) of executable applications are
 bundled with appropriate distributions.
-    * [ ] comment_here
-    * [ ] OSGeo Live - comment_here
+    * [x] PROJ is available from a long list software distributions, including Debian, Ubuntu, RedHat, OpenSuse, Homebrew, Anaconda, OSGeo4W and many more.
+    * [X] OSGeo Live - [PROJ is included in OSGeo live](https://live.osgeo.org/en/overview/overview.html#geospatial-libraries)
 
 Projects
 --------
 
 Projects do not exist in isolation; and are expected to communicate
 and collaborate on key issues.
- * List_interaction_with_other_projects_here
+ * The PROJ project regularly interact with C/C++ based projects from the OSGeo familiy (GDAL, QGIS, PostGIS, etc), package managers and various other downstream projects.
 
 
 SAC
 ---
 
 1. The following should be set up:
-   * [ ] osgeo.org/projects/projectname project page
+   * [x] osgeo.org/projects/projectname project page - https://www.osgeo.org/projects/proj4/
 2. A project may optionally request SAC help to make use of:
-   * [ ] projectname.osgeo.org sub-domain
-   * [ ] OSGeo issue tracker
-   * [ ] OSGeo mailing list
-   * [ ] OSGeo svn or git
-   * [ ] OSGeo download folder
+   * [x] [projectname.osgeo.org sub-domain](http://proj.osgeo.org) - redirects to https://proj.org/ 
+   * [ ] OSGeo issue tracker - [The project uses GitHub for tracking issues](https://github.com/OSGeo/PROJ/issues)
+   * [x] [OSGeo mailing list](https://lists.osgeo.org/pipermail/proj/)
+   * [ ] OSGeo svn or git - [The project uses GitHub to store the official git repository](https://github.com/OSGeo/PROJ/)
+   * [x] [OSGeo download folder](http://download.osgeo.org/proj/)
