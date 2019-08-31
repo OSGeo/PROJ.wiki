@@ -31,11 +31,11 @@ Copyright and License
 
 1. All project source code is available under an Open Source
 license.
-   * [x] [MIT](https://github.com/OSGeo/proj.4/blob/master/COPYING)
+   * [x] [MIT](https://github.com/OSGeo/PROJ/blob/master/COPYING)
 
 2. Project documentation is available under an open license.
-   * [x] [User Manual](https://proj4.org/index.html)
-   * [x] [License of user Manual](https://github.com/OSGeo/proj.4/blob/master/COPYING)
+   * [x] [User Manual](https://proj.org/index.html)
+   * [x] [License of user Manual](https://github.com/OSGeo/PROJ/blob/master/COPYING)
 
 3. The project code, documentation and data has been adequately
 vetted to assure it is all properly licensed, and a copyright notice
@@ -54,14 +54,14 @@ Process
 -------
 
 1. The project has code under configuration management:   
-   * [x] GitHub: https://github.com/OSGeo/proj.4
+   * [x] GitHub: https://github.com/OSGeo/PROJ
 
 2. The project uses an issue tracker and keeps the status of the
 issue tracker up to date:   
-   * [x] https://github.com/OSGeo/proj.4/issues
+   * [x] https://github.com/OSGeo/PROJ/issues
 
 3. The project has documented its management processes:
-   * [x] [https://proj4.org/community/rfc/rfc-1.html](RFC1) 
+   * [x] [https://proj.org/community/rfc/rfc-1.html](RFC1) 
 
 Documentation
 -------------
