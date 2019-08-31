@@ -63,11 +63,18 @@ List or reference a table of committers, including:
 * Committer (or employer) has signed contribution agreement? (yes/no)
 
 
-| Committer | Username | Affiliatoin | Contribution Agreement Signed? | OK? |
-|-----------|----------|-------------|--------------------------------|-----|
-|           |          |             |                                |     |
-|           |          |             |                                |     |
-|           |          |             |                                |     |
+| Committer       | Username       | Affiliation       | Contribution Agreement Signed? | OK? |
+|-----------------|----------------|-------------------|--------------------------------|-----|
+| Frank Warmerdam | warmerdam      |                   |                                |     |
+| Even Rouault    | rouault        | Spatialys         |                                |     |
+| Kristian Evers  | kbevers        | SDFE              |                                |     |
+| Thomas Knudsen  | busstoptaktik  | SDFE              |                                |     |
+| Howard Butler   | hobo           | Hobu Inc          |                                |     |
+| Mike Taves      | mwtoews        | GNS Science       |                                |     |
+| Kurt Schwehr    | schwehr        | Google            |                                |     |
+| Charles Karney  | cffk           |                   |                                |     |
+
+
 
 # Further Issues
 
