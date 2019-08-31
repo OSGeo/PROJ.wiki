@@ -20,7 +20,8 @@ and include:
 2. Active and healthy community:
    * [x] The project should have a community of developers and users who
     actively collaborate and support each other in a healthy way.
-     * comment_here
+     * The mailing list archive is filled with many examples of users and developers helping each other.
+
    * [x] Long term viability of the project is demonstrated by showing
      participation and direction from multiple developers, who come from
      multiple organisations.
