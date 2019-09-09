@@ -67,7 +67,7 @@ List or reference a table of committers, including:
 | Even Rouault    | rouault        | Spatialys         |                                |     |
 | Kristian Evers  | kbevers        | SDFE              |                                |     |
 | Thomas Knudsen  | busstoptaktik  | SDFE              |                                |     |
-| Howard Butler   | hobo           | Hobu Inc          |                                |     |
+| Howard Butler   | hobu           | Hobu Inc          |                                |     |
 | Mike Taves      | mwtoews        | GNS Science       |                                |     |
 | Kurt Schwehr    | schwehr        | Google            |                                |     |
 | Charles Karney  | cffk           |                   |                                |     |
