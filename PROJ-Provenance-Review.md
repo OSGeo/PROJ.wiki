@@ -33,11 +33,9 @@ List of source files, including code, documentation and data, including:
 * Ok? (Yes/No/Black implies not checked yet)
 * Comment(s)
 
-| File                         | License      | Copyright holder                | Licensed? | Issue(s)? | OK? | Comments |
-|------------------------------|--------------|---------------------------------|-----------|-----------|-----|----------|
-|                              |              |                                 |           |           |     |          |
-|                              |              |                                 |           |           |     |          |
-|                              |              |                                 |           |           |     |          |
+The list of source files and their license status is maintained on Google Docs:
+
+https://docs.google.com/spreadsheets/d/1Bdu73lw8I1iFX4cb7CIUF6yqWGDTcZKBfW0cUsEjCXk/edit?usp=sharing
 
 # Copyright Holders
 
