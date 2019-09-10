@@ -63,15 +63,20 @@ List or reference a table of committers, including:
 
 | Committer       | Username       | Affiliation       | Contribution Agreement Signed? | OK? |
 |-----------------|----------------|-------------------|--------------------------------|-----|
-| Frank Warmerdam | warmerdam      |                   |                                |     |
-| Even Rouault    | rouault        | Spatialys         |                                |     |
-| Kristian Evers  | kbevers        | SDFE              |                                |     |
-| Thomas Knudsen  | busstoptaktik  | SDFE              |                                |     |
-| Howard Butler   | hobu           | Hobu Inc          |                                |     |
-| Mike Taves      | mwtoews        | GNS Science       |                                |     |
-| Kurt Schwehr    | schwehr        | Google            |                                |     |
-| Charles Karney  | cffk           |                   |                                |     |
+| Frank Warmerdam | warmerdam      |                   | No                             | Yes |
+| Even Rouault    | rouault        | Spatialys         | No                             | Yes |
+| Kristian Evers  | kbevers        | SDFE              | No                             | Yes |
+| Thomas Knudsen  | busstoptaktik  | SDFE              | No                             | Yes |
+| Howard Butler   | hobu           | Hobu Inc          | No                             | Yes |
+| Mike Taves      | mwtoews        | GNS Science       | No                             | Yes |
+| Kurt Schwehr    | schwehr        | Google            | No                             | Yes |
+| Charles Karney  | cffk           |                   | No                             | Yes |
 
+The project has opted to not ask committers to sign a contribution agreement because 1) the MIT
+license is permissive which eliminates the desire to re-license the software, 2) it's an added layer
+of complexity to the project and 3) some developers has expressed that they will not sign such
+an agreement. An article on the problems with instating a contribution agreement can be found
+[here](https://ben.balter.com/2018/01/02/why-you-probably-shouldnt-add-a-cla-to-your-open-source-project/)
 
 
 # Further Issues
