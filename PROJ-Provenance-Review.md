@@ -106,3 +106,19 @@ an agreement. An article on the problems with instating a contribution agreement
 # Further Issues
 
 List or reference a list of any outstanding issues not already listed above. Typically link to issues in project's issue tracker.
+
+## EPSG registry license compatibility
+
+The ​EPSG Terms of Use requires that modified data is not attributed to the EPSG Dataset when the modifications fall outside of the permitted list:
+
+> No data that has been modified other than as permitted in these Terms of Use shall be attributed to the EPSG Dataset. 
+
+As long as the data is not attributed to the EPSG dataset, the terms of the MIT license used for PROJ can also cover the SQL files and resulting database.
+
+Both the OSD & DSFG permit only allowing modifications when a different name is used, to dissociate the original author from the modified work:
+
+> 4. Integrity of The Author's Source Code
+
+> The license may restrict source-code from being distributed in modified form only if the license allows the distribution of "patch files" with the source code for the purpose of modifying the program at build time. The license must explicitly permit distribution of software built from modified source code. The license may require derived works to carry a different name or version number from the original software. (This is a compromise. The Debian group encourages all authors not to restrict any files, source or binary, from being modified.)
+
+This has allowed PROJ 6.0.0 and newer to stay in the main component of the Debian archive.
