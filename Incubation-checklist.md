@@ -115,7 +115,7 @@ Marketing
 1. Marketing artefacts have been created about the project in line
 with the incubation criteria listed in the OSGeo Marketing Committee’s
 Marketing Artefacts.
-  * [ ] OSGeo Live - comment_here
+  * [x] [OSGeo Live](https://live.osgeo.org/en/overview/proj4_overview.html) - PROJ has been available through OSGeo live for a long time.
   * [x] Logo - Added to the docs
 
 2. Ideally, stable version (s) of executable applications are
