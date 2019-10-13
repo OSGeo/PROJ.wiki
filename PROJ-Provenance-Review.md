@@ -46,12 +46,36 @@ List or reference all copyright holders of the project's source files. These are
 * Issue? (link if issue if one exists)
 * Comments
 
-| Copyright Holder | Contact details         | Issue? | Comments |
-|------------------|-------------------------|--------|----------|
-|                  |                         |        |          |
-|                  |                         |        |          |
-|                  |                         |        |          |
-
+| Copyright Holder                   | Contact details                  | Issue? | Comments                                                                          |
+|------------------------------------|----------------------------------|--------|-----------------------------------------------------------------------------------|
+| Even Rouault                       | even.rouault@spatialys.com       |        |                                                                                   |
+| Saurav Mohapatra                   | mohaps@gmail.com                 |        |                                                                                   |
+| Niels Lohmann                      | mail@nlohmann.me                 |        |                                                                                   |
+| Dropbox Inc.                       | dropbox.com                      |        |                                                                                   |
+| Thomas Knudsen                     | thokn@sdfe.dk                    |        |                                                                                   |
+| Frank Warmerdam                    | warmerdam@pobox.com              |        |                                                                                   |
+| Charles Karney                     | charles@karney.com               |        |                                                                                   |
+| Kurt Schwehr                       | schwehr@gmail.com                |        |                                                                                   |
+| Howard Butler                      | howard@hobu.co                   |        |                                                                                   |
+| Kristian Evers                     | kreve@sdfe.dk                    |        |                                                                                   |
+| Andrea Antonello                   | andrea.antonello@hydrologis.com  |        |                                                                                   |
+| Martin Desruisseaux                | martin.desruisseaux@geomatys.com |        |                                                                                   |
+| Drazen Tutic                       | dtutic@geof.hr                   |        |                                                                                   |
+| Lovro Gradiser                     | Unknown                          |        | Worked on the same code as Drazen Tutic, who presumably can pass on any enquiries |
+| Philippe Rivière                   | philippe.riviere@illisible.net   |        |                                                                                   |
+| Lukasz Komsta                      | sp8qed@onet.eu                   |        |                                                                                   |
+| Bojan Savric                       | BSavric@esri.com                 |        |                                                                                   |
+| Juernjakob Dugge                   | juernjakob@gmail.com             |        |                                                                                   |
+| Martin Raspaud                     | martin.raspaud@smhi.se           |        |                                                                                   |
+| Didier Richard                     | didier.richard@ign.fr            |        |                                                                                   |
+| Thomas Flemming                    | tf@ttqv.com                      |        |                                                                                   |
+| Michael.A.Bull                     | Michael.A.Bull@jpl.nasa.gov      |        |                                                                                   |
+| Bernhard Jenny                     | bernie.jenny@monash.edu          |        |                                                                                   |
+| Martin Lambers                     | marlam@marlam.de                 |        |                                                                                   |
+| California Institute of Technology | www.caltech.edu                  |        |                                                                                   |
+| Ivan Veselov                       | veselov@gmail.com                |        |                                                                                   |
+| Andrey Kiselev                     | dron@ak4719.spb.edu              |        |                                                                                   |
+| Free Software Foundation           | www.fsf.org                      |        |                                                                                   |
 # Committers
 
 List or reference a table of committers, including:
