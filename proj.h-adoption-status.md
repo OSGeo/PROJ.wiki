@@ -21,6 +21,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | MapServer               | Unused                 | Still used in 7.x     | Used in 8.0dev    | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
 | Merkaartor              | Unused                 | Still used            | Not yet           | Last upstream release on 2016-09-06<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/178) |
 | Metview                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
+| MS4W               | Unused                 | Still used     | Not yet    | [Upstream issue about PROJ 6.0.0 support](https://ms4w.com/trac/ticket/198) |
 | NCL                     | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
 | node-mapnik             | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | octproj                 | Unused                 | Still used            | Not yet           | [GNU Octave package](https://octave.sourceforge.io/octproj/)<br/>[Upstream issue about PROJ 6.0.0 support](https://savannah.gnu.org/bugs/index.php?56039) |
