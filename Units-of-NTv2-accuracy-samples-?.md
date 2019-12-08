@@ -1,6 +1,6 @@
 | NTv2 filename              |  Producer      |  Min/Mean/Max lat accuracy       |  Unit    | Confirmed by producer |
 |----------------------------|----------------|----------------------------------|----------|-----------------------|
-| rdtrans2008.gsb            | Kadaster       | 1e-3 / 1e-3 / 1e-3               | Metre    | Yes                   |
+| rdtrans2008/rdtrans2018.gsb| Kadaster       | 1e-3 / 1e-3 / 1e-3               | Metre    | Yes                   |
 | ntv2_0.gsb                 | NRCan          | 0 / 0.27 / 13    (1st subgrid)   | Metre    | Yes                   |
 | ntf_r93.gsb                | IGN France     | 1.6e-4 / 0.035 / 0.065           | Second   | Yes                   |
 | BWTA2017.gsb               | LGL            | 1.6e-5 / 6.3e-5 / 1.4e-4         | Second ? | Not yet...            |
