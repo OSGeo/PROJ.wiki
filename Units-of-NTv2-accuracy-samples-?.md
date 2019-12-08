@@ -10,7 +10,7 @@
 | CHENyx06a.gsb              | Swisstopo      | 1e-3 / 1e-3 / 1e-3               | ????     | Not yet...            |
 | D73_ETRS89_geo.gsb         | DGTerritorio   | 1.5e-3 / 1.5e-3 / 1.5e-3         | Second ? | Not yet...            |
 | GDA94_GDA2020_conformal_and| ICSM           | 1e-7 / 7e-4 / 3e-2  (1st subgrid)| Second ? | Not yet...            |
-|             _distortion.gsb|                |                                  |          |                       |  
+|             _distortion.gsb|                | Use nodata = -1                  |          |                       |  
 | A66_National_13_09_01.gsb  | ICSM           | 1e-3 / 8e-3 / 1e-2 (1st subgrid) | Second ? | Not yet...            |
 
 Remarks:
