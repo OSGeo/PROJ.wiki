@@ -9,9 +9,9 @@
 | bd72lb72_etrs89lb08.gsb    | IGN Belgium                  | 0.01 / 0.01 / 0.01               | Metre    | Yes                   |
 | CHENyx06a.gsb              | Swisstopo Switzerland        | 1e-3 / 1e-3 / 1e-3               | Second   | Yes                   |
 | D73_ETRS89_geo.gsb         | DGTerritorio Portugal        | 1.5e-3 / 1.5e-3 / 1.5e-3         | Second ? | Not yet...            |
-| GDA94_GDA2020_conformal_and| ICSM Australia               | 1e-7 / 7e-4 / 3e-2  (1st subgrid)| Second ? | Not yet...            |
+| GDA94_GDA2020_conformal_and| ICSM Australia               | 1e-7 / 7e-4 / 3e-2  (1st subgrid)| Second   | Yes                   |
 |             _distortion.gsb|                              | Use nodata = -1                  |          |                       |  
-| A66_National_13_09_01.gsb  | ICSM  Australia              | 1e-3 / 8e-3 / 1e-2 (1st subgrid) | Second ? | Not yet...            |
+| A66_National_13_09_01.gsb  | ICSM  Australia              | 1e-3 / 8e-3 / 1e-2 (1st subgrid) | Second   | Yes                   |
 
 Remarks:
 - bd72lb72_etrs89lb08.gsb : documented by EPSG to have a 0.01 m accuracy
