@@ -8,7 +8,7 @@
 | OSTN15_NTv2_OSGBtoETRS.gsb | Ordnance Survey Great Britain| 1e-6 / 5e-6 / 3e-5               | Second | Yes            |
 | bd72lb72_etrs89lb08.gsb    | IGN Belgium                  | 0.01 / 0.01 / 0.01               | Metre    | Yes                   |
 | CHENyx06a.gsb              | Swisstopo Switzerland        | 1e-3 / 1e-3 / 1e-3               | Second   | Yes                   |
-| D73_ETRS89_geo.gsb         | DGTerritorio Portugal        | 1.5e-3 / 1.5e-3 / 1.5e-3         | Second ? | Not yet...            |
+| D73_ETRS89_geo.gsb         | DGTerritorio Portugal        | 1.5e-3 / 1.5e-3 / 1.5e-3         | Second   | Yes                   |
 | GDA94_GDA2020_conformal_and| ICSM Australia               | 1e-7 / 7e-4 / 3e-2  (1st subgrid)| Second   | Yes                   |
 |             _distortion.gsb|                              | Use nodata = -1                  |          |                       |  
 | A66_National_13_09_01.gsb  | ICSM  Australia              | 1e-3 / 8e-3 / 1e-2 (1st subgrid) | Second   | Yes                   |
