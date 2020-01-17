@@ -3,9 +3,9 @@
 | rdtrans2008/rdtrans2018.gsb| Kadaster Netherlands         | 1e-3 / 1e-3 / 1e-3               | Metre    | Yes                   |
 | ntv2_0.gsb                 | NRCan Canada                 | 0 / 0.27 / 13    (1st subgrid)   | Metre    | Yes                   |
 | ntf_r93.gsb                | IGN France                   | 1.6e-4 / 0.035 / 0.065           | Second   | Yes                   |
-| BWTA2017.gsb               | LGL Germany                  | 1.6e-5 / 6.3e-5 / 1.4e-4         | Second ? | Not yet...            |
+| BWTA2017.gsb               | LGL Germany                  | 1.6e-5 / 6.3e-5 / 1.4e-4         | Second   | Yes                   |
 | nzgd2kgrid0005.gsb         | LINZ New Zealand             | 5.9e-4 / 0.03 / 0.1              | Second   | Yes                   |
-| OSTN15_NTv2_OSGBtoETRS.gsb | Ordnance Survey Great Britain| 1e-6 / 5e-6 / 3e-5               | Second | Yes            |
+| OSTN15_NTv2_OSGBtoETRS.gsb | Ordnance Survey Great Britain| 1e-6 / 5e-6 / 3e-5               | Second   | Yes            |
 | bd72lb72_etrs89lb08.gsb    | IGN Belgium                  | 0.01 / 0.01 / 0.01               | Metre    | Yes                   |
 | CHENyx06a.gsb              | Swisstopo Switzerland        | 1e-3 / 1e-3 / 1e-3               | Second   | Yes                   |
 | D73_ETRS89_geo.gsb         | DGTerritorio Portugal        | 1.5e-3 / 1.5e-3 / 1.5e-3         | Second   | Yes                   |
