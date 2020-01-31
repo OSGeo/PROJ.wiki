@@ -35,7 +35,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | python-mapnik           | Unused                 | Still used            | Not yet           | Uses PROJ via Mapnik |
 | QGIS                    | Unused                 | Removed               | Adopted           | 3.4.x partially supports proj.h<br/>3.8.x fully supports proj.h |
 | QMapShack               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://bitbucket.org/maproom/qmapshack/issues/438) |
-| R: lwgeom               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)<br/>Fixed on GitHub, not yet on CRAN |
+| R: lwgeom               | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://github.com/r-spatial/lwgeom/issues/42)<br/>Fixed on GitHub, not yet on CRAN<br/>0.2-0 is now on CRAN, which uses proj.h when found, and no longer needs the proj_api.h compatibility flag. |
 | R: rgdal                | Removed (parts copied) | Still used            | Not yet           | Fixed on GitHub/r-forge, still to be submitted to CRAN; @edzer, @rsbivand |
 | R: sf                   | Removed (parts copied) | Still used            | Adopted           | 0.7-4 supports proj.h |
 | SAGA                    | Still used             | Not yet               | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)<br/>7.3.0 supports PROJ 6 |
