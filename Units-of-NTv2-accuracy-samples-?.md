@@ -12,6 +12,10 @@
 | GDA94_GDA2020_conformal_and| ICSM Australia               | 1e-7 / 7e-4 / 3e-2  (1st subgrid)| Second   | Yes                   |
 |             _distortion.gsb|                              | Use nodata = -1                  |          |                       |  
 | A66_National_13_09_01.gsb  | ICSM  Australia              | 1e-3 / 8e-3 / 1e-2 (1st subgrid) | Second   | Yes                   |
+| CA61_003.GSB               | IBGE Brazil                  |                                  | Metre    | Yes                   |
+| CA7072_003.GSB             | IBGE Brazil                  |                                  | Metre    | Yes                   |
+| SAD69_003.GSB              | IBGE Brazil                  |                                  | Metre    | Yes                   |
+| SAD96_003.GSB              | IBGE Brazil                  |                                  | Metre    | Yes                   |
 
 Remarks:
 - bd72lb72_etrs89lb08.gsb : documented by EPSG to have a 0.01 m accuracy
