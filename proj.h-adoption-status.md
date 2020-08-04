@@ -15,7 +15,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | LAMMPS                  | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
 | libgeotiff              | Unused                 | Removed               | Adopted           | 1.5.0 first version to use proj.h |
 | libosmium               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
-| libspatialite           | Unused                 | Still used            | Not yet           | Last upstream release on 2015-09-07<br/>[Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7) |
+| libspatialite           | Unused                 | Still used            | Adopted           | Last upstream release on 2015-09-07<br/>[Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7)<br/>5.0.0-rc1 has support for proj.h |
 | Magics                  | Unused                 | Unused (was < 4.3)        | Used (since 4.3)           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | Mapnik                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
 | MapServer               | Unused                 | Still used in 7.x     | Used in 8.0dev    | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766) |
@@ -41,7 +41,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | SAGA                    | Still used             | Not yet               | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://sourceforge.net/p/saga-gis/bugs/271/)<br/>7.3.0 supports PROJ 6 |
 | shapelib                | Unused                 | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
 | sosi2osm                | Unused                 | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
-| spatialite_gui          | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea) |
+| spatialite_gui          | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea)<br/>5.0.0-beta1 has support for proj.h |
 | spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
 | SUMO                    | Unused                 | Still used / Unused   | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)<br/>
 | survex                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://trac.survex.com/ticket/102) |
