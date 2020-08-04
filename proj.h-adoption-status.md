@@ -7,10 +7,10 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | ----------------------- | ---------------------- | --------------------- | ----------------- | -------- |
 | Cartopy                 | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/SciTools/cartopy/issues/1140)<br/>[PR: SciTools/cartopy#1252](https://github.com/SciTools/cartopy/pull/1252)  |
 | CDO                     | Removed                | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://code.mpimet.mpg.de/issues/8988)<br/>CDO 1.9.8 will support proj.h |
-| GDAL                    | Unused                 | Removed               | Adopted           | PROJ 5 support in GDAL 2.4. PROJ 6 API use for GDAL 3.0 (May 2019) |
+| GDAL                    | Unused                 | Removed               | Adopted           | PROJ 5 support in GDAL 2.4.<br/>PROJ 6 API use for GDAL 3.0 (May 2019) |
 | Geo::Proj4              | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/markov2/perl5-Geo-Proj4/issues/1) |
 | gpx2shp                 | Still used             | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
-| GRASS GIS               | Unused                 | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6, PROJ 6 API use for GRASS 7.8 |
+| GRASS GIS               | Unused                 | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6,<br/>PROJ 6 API use for GRASS 7.8 |
 | IFrIT                   | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
 | LAMMPS                  | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
 | libgeotiff              | Unused                 | Removed               | Adopted           | 1.5.0 first version to use proj.h |
@@ -42,11 +42,11 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | shapelib                | Unused                 | Removed               | N/A               | PROJ dependency removed in shapelib 1.5.0 |
 | sosi2osm                | Unused                 | Stil used             | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/Gnonthgol/sosi2osm/issues/9) |
 | spatialite_gui          | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/spatialite_gui/info/8349866db6b8eeea)<br/>5.0.0-beta1 has support for proj.h |
-| spatialite-tools        | Unused                 | Still used            | Not yet           | Uses PROJ via libspatialite |
+| spatialite-tools        | Unused                 | Still used            | Adopted           | Uses PROJ via libspatialite |
 | SUMO                    | Unused                 | Still used / Unused   | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/eclipse/sumo/issues/5299)<br/>
 | survex                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://trac.survex.com/ticket/102) |
 | Therion                 | Unused                 | Still used            | Adopted           | 5.4.4 supports proj.h for PROJ >= 5 & proj_api.h for PROJ < 5<br/>[Upstream issue about PROJ 6.0.0 support](https://github.com/therion/therion/issues/130) |
 | Thuban                  | Still used             | Still used            | Not yet           | Last upstream release on 2009-09-21 |
-| VTK                     | Still used             | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554). It seems a different solution, supporting both 4,5 & 6, has been [merged now](https://gitlab.kitware.com/vtk/vtk/merge_requests/5582) |
+| VTK                     | Still used             | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://gitlab.kitware.com/vtk/vtk/issues/17554).<br/>It seems a different solution, supporting both 4,5 & 6, has been [merged now](https://gitlab.kitware.com/vtk/vtk/merge_requests/5582) |
 | Xastir                  | Removed                | Removed               | N/A               | [Upstream issue about PROJ 6.0.0 support](https://github.com/Xastir/Xastir/issues/47) |
 | XyGrib                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/opengribs/XyGrib/issues/200) |
