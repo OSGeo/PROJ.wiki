@@ -20,7 +20,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | Magics                  | Unused                 | Unused (was < 4.3)    | Used (since 4.3)  | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | Mapnik                  | Unused                 | Still used            | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036)
 | MapServer               | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766)<br/>7.6.0 supports proj.h |
-| Merkaartor              | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/193)<br/>0.19.0 will have support for proj.h. |
+| Merkaartor              | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/193)<br/>0.19.0 has support for proj.h. |
 | Metview                 | Unused                 | Unused (was < 5.8)           | Used (since 5.8)           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
 | MS4W               | Unused                 | Still used     | Not yet    | [Upstream issue about PROJ 6.0.0 support](https://ms4w.com/trac/ticket/198) |
 | NCL                     | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/NCAR/ncl/issues/88) |
