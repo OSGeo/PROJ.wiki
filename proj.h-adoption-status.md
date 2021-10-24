@@ -17,8 +17,8 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | libgeotiff              | Unused                 | Removed               | Adopted           | 1.5.0 first version to use proj.h |
 | libosmium               | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0](https://github.com/osmcode/libosmium/issues/277) |
 | libspatialite           | Unused                 | Still used            | Adopted           | Last upstream release on 2015-09-07<br/>[Upstream issue about PROJ 6.0.0 support](https://www.gaia-gis.it/fossil/libspatialite/info/6eabdf0e6d3520a7)<br/>5.0.0-rc1 has support for proj.h |
-| Magics                  | Unused                 | Unused (was < 4.3)        | Used (since 4.3)           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
-| Mapnik                  | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036) |
+| Magics                  | Unused                 | Unused (was < 4.3)    | Used (since 4.3)  | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
+| Mapnik                  | Unused                 | Still used            | Not yet / Adopted | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapnik/mapnik/issues/4036)
 | MapServer               | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 6.0.0 support](https://github.com/mapserver/mapserver/issues/5766)<br/>7.6.0 supports proj.h |
 | Merkaartor              | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 6.0.0 support](https://github.com/openstreetmap/merkaartor/issues/193)<br/>0.19.0 will have support for proj.h. |
 | Metview                 | Unused                 | Unused (was < 5.8)           | Used (since 5.8)           | [Upstream issue about PROJ 6.0.0 support](https://jira.ecmwf.int/browse/SUP-2809) |
