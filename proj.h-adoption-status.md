@@ -10,7 +10,7 @@ APIs.  Because packaging systems and most users use releases, but fixes are made
 | GDAL                    | Unused                 | Removed               | Adopted           | PROJ 5 support in GDAL 2.4.<br/>PROJ 6 API use for GDAL 3.0 (May 2019) |
 | Geo::Proj4              | Still used             | Still used            | Not yet           | [Upstream issue about PROJ 5.0.0 support](https://github.com/markov2/perl5-Geo-Proj4/issues/1) |
 | gpx2shp                 | Still used             | Not yet               | Not yet           | Last upstream release on 2014-03-02 |
-| gnudatalanguage         | Unused                 | Still used            | Not yet           | [Upstream issue about PROJ 8.0.0 support](https://github.com/gnudatalanguage/gdl/issues/893)
+| gnudatalanguage         | Unused                 | Still used            | Adopted           | [Upstream issue about PROJ 8.0.0 support](https://github.com/gnudatalanguage/gdl/issues/893)<br/>1.0.0 has support for proj.h
 | GRASS GIS               | Unused                 | Used only with PROJ 4 | Adopted           | PROJ 5 support in GRASS 7.6,<br/>[PROJ 6 API use for GRASS 7.8+](https://github.com/OSGeo/grass/pull/1240) |
 | IFrIT                   | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
 | LAMMPS                  | Still used             | Still used            | Not yet           | Uses PROJ via VTK |
